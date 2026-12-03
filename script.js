@@ -8,18 +8,16 @@ document.addEventListener('DOMContentLoaded', function () {
   var statementBg = document.getElementById('statement-bg');
   var more = document.querySelector('.more');
 
- // --- MOUSE WHEEL İLE YAĞ GİBİ SMOOTH YATAY KAYDIRMA ---
+  // --- MOUSE WHEEL İLE YAĞ GİBİ SMOOTH YATAY KAYDIRMA ---
   if (more) {
     var targetScroll = more.scrollLeft;
     var currentScroll = more.scrollLeft;
     var isAnimating = false;
 
     function smoothScrollLoop() {
-      // Mevcut pozisyon ile hedef pozisyon arasındaki mesafeyi yumuşakça kapat (0.1 yumuşaklık katsayısı)
       currentScroll += (targetScroll - currentScroll) * 0.1;
       more.scrollLeft = currentScroll;
 
-      // Hedefe çok yaklaştıysa animasyonu durdur
       if (Math.abs(targetScroll - currentScroll) > 0.5) {
         requestAnimationFrame(smoothScrollLoop);
       } else {
@@ -33,7 +31,6 @@ document.addEventListener('DOMContentLoaded', function () {
         e.preventDefault();
 
         var maxScroll = more.scrollWidth - more.clientWidth;
-        // İvme katsayısı (e.deltaY * 2.2)
         targetScroll = Math.max(0, Math.min(maxScroll, targetScroll + e.deltaY * 2.2));
 
         if (!isAnimating) {
@@ -43,14 +40,20 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     }, { passive: false });
   }
+
   // haberler.js kontrolü
   if (typeof HABERLER === 'undefined' || !HABERLER.length) {
     console.error("HABERLER değişkeni bulunamadı. haberler.js yüklenemedi.");
     return;
   }
 
-  // 1. Kartları doldur
-  var listeHaberleri = HABERLER.filter(function (h) { return h.id !== 'manset'; });
+  // 1. Öncelikli haberleri en başa alarak listeyi sırala
+  var listeHaberleri = HABERLER
+    .filter(function (h) { return h.id !== 'manset'; })
+    .sort(function (a, b) {
+      return (b.oncelikli ? 1 : 0) - (a.oncelikli ? 1 : 0);
+    });
+
   var kartlar = Array.prototype.slice.call(document.querySelectorAll('.more .item'));
 
   kartlar.forEach(function (kart, index) {
@@ -90,15 +93,25 @@ document.addEventListener('DOMContentLoaded', function () {
       title: link ? link.textContent : '',
       href: link ? link.getAttribute('href') : '#',
       gorsel: haber ? haber.gorsel : '',
+      oncelikli: haber ? Boolean(haber.oncelikli) : false,
       item: item
     };
   });
 
-  var current = 0;
+  // Dev manşet döngüsünde sadece öncelikli haberler varsa onların indexlerini kullan, yoksa hepsini kullan
+  var oncelikliIndexler = [];
+  stories.forEach(function (s, idx) {
+    if (s.oncelikli) oncelikliIndexler.push(idx);
+  });
+  var havuzIndexleri = oncelikliIndexler.length > 0
+    ? oncelikliIndexler
+    : stories.map(function (_, idx) { return idx; });
+
+  var current = havuzIndexleri[0];
   var paused = false;
 
   var recentIndexes = [];
-  var MAX_HISTORY = Math.min(8, stories.length - 1);
+  var MAX_HISTORY = Math.min(8, havuzIndexleri.length - 1);
 
   function fill(story) {
     if (!story) return;
@@ -143,7 +156,6 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     }
 
-    // Hover yaparken anında değiştir (instant), otomatik döngüde fade efekti ver
     if (instant) {
       fill(stories[current]);
     } else {
@@ -159,7 +171,7 @@ document.addEventListener('DOMContentLoaded', function () {
   stories.forEach(function (story, index) {
     story.item.addEventListener('mouseenter', function () {
       paused = true;
-      show(index, true); // Anında manşeti değiştir
+      show(index, true);
     });
 
     story.item.addEventListener('mouseleave', function () {
@@ -167,22 +179,20 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
-  // İlk açılış
-  show(0, true);
+  // İlk açılış (Öncelikli ilk haberle başlar)
+  show(havuzIndexleri[0], true);
 
-  // 5 saniyede bir otomatik döngü
+  // 5 saniyede bir otomatik döngü (Sadece öncelikli havuz içinde döner)
   setInterval(function () {
     if (paused) return;
 
-    var availableIndexes = [];
-    for (var i = 0; i < stories.length; i++) {
-      if (recentIndexes.indexOf(i) === -1) {
-        availableIndexes.push(i);
-      }
-    }
+    var availableIndexes = havuzIndexleri.filter(function (idx) {
+      return recentIndexes.indexOf(idx) === -1;
+    });
 
     if (availableIndexes.length === 0) {
-      availableIndexes = [(current + 1) % stories.length];
+      var pos = havuzIndexleri.indexOf(current);
+      availableIndexes = [havuzIndexleri[(pos + 1) % havuzIndexleri.length]];
     }
 
     var randomIndex = availableIndexes[Math.floor(Math.random() * availableIndexes.length)];
