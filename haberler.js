@@ -15,6 +15,10 @@ var HABERLER = [
     sure: "5 dk okuma",
     gorsel: "",
     gorselAciklama: "[Fotoğraf açıklaması ve kaynağı]",
+    galeri: [
+      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    ],
     metin: [
       "[Haber metninin ilk paragrafı buraya gelecek.]",
       "## [Alt başlık]",
@@ -22,7 +26,7 @@ var HABERLER = [
       "[Haber metninin üçüncü paragrafı buraya gelecek.]"
     ]
   },
-{
+  {
     id: "haber-1",
     kategori: "YAŞAM",
     baslik: "71 Yıllık Berber, Müşterileriyle Dostluk Bağını Sürdürüyor",
@@ -32,6 +36,10 @@ var HABERLER = [
     sure: "3 dk okuma",
     gorsel: "images/demetçayir_LATE_74782_179331_IMG_4909.jpg",
     gorselAciklama: "Eskişehir'de 71 yıldır aralıksız berberlik yapan Zeki Tarhan",
+    galeri: [
+      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    ],
     metin: [
       "Eskişehir’de 71 yıldır aralıksız berberlik yapan Zeki Tarhan (83), hala dükkanını ilk günkü hevesiyle açtığını söyledi. Küçük dükkanından kazandığıyla 3 çocuğunu büyütüp okuttuğunu ifade eden Tarhan, “Müşterilerim uzun yıllardır benden başkasına tıraş olmaz. Ayağında kısa pantolonla gelip şu anda dede olmuş müşterilerim hala bana geliyor” dedi.",
       "Eskişehir’de oturan Zeki Tarhan, 12 yaşındayken meslek arayışına girdiği sırada abileri ve babasının teşvik etmesiyle 1955 yılında berber çıraklığına başladı. Berberliği çok sevdiğini fark ederek mesleğini severek yapmaya başlayan Tarhan, kazancıyla evini geçindirip 3 çocuğunu büyüttü. Mesleğinde 71 yılı geride bırakmasına rağmen her sabah ilk günkü hevesle dükkanını açtığını söyleyen Tarhan, güne tıraş malzemelerini temizleyip tezgâha dizerek başladığını, dükkânın temizliğini yaptıktan sonra müşterilerini beklediğini anlattı.",
@@ -51,6 +59,10 @@ var HABERLER = [
     sure: "5 dk okuma",
     gorsel: "images/fon vurgunu.jpeg",
     gorselAciklama: "",
+    galeri: [
+      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    ],
     metin: [
       "Manisa Akhisar’daki süt fabrikası atıl bırakılırken şirket borsada katbekat şişirildi; o hisseler fonlara doldurulurken denetleyen ile denetlenen aynı masada oturuyordu. Türkiye’de ne zaman büyük bir finansal kriz patlasa kamuoyuna hemen 'denetimsizlik' veya 'mevzuat açığı' masalı anlatılır. Oysa son dönemde yatırım fonları üzerinden patlayan ve yüz milyarlarca lirayı yutan tablo, denetimsizliğin değil; bilakis her şeyin kayıt altında olduğu bir sistemde göz göre göre işletilen bir mekanizmanın hikâyesidir.",
       "Meseleyi karmaşık borsa terimlerinden arındırıp en yalın haliyle anlatalım. Önce Borsa İstanbul’da işlem gören, bölgesel olarak bilinen ancak borsa ölçeğinde 'sığ' sayılabilecek bir şirket seçiyorsunuz. Somut örneğimiz Manisa Akhisar Organize Sanayi Bölgesi’nde peynir ve süt tesisleri bulunan Gündoğdu Gıda. Şirket Ağustos 2024’te 35 liradan halka arz edildiğinde, toplam piyasa değeri yaklaşık 1 milyar liraydı. Borsada fiilen dönen yüzde 30’luk halka açık payın büyüklüğü ise sadece 315 milyon lira civarındaydı. O günlerde İzmir, Eskişehir ve Şanlıurfa’da devasa fabrikaları bulunan yarım asırlık sektör devi Pınar Süt’ün borsa değeri ise yaklaşık 4 milyar liraydı; yani her şey doğal mecrasındaydı.",
@@ -72,7 +84,7 @@ var HABERLER = [
       "**Prof. Dr. Emre & Kerem Alkin:** Biri eski büyükelçi ve ekonomi bürokratı, diğeri üniversite rektörü. Tera Grubu yönetiminde yer alarak yapıya akademik vitrin sağladıkları gerekçesiyle soruşturmaya girdiler."
     ]
   },
-{
+  {
     id: "haber-3",
     kategori: "DÜNYA",
     baslik: "Azerbaycan ve Aliyev’in Hamleleri",
@@ -82,6 +94,10 @@ var HABERLER = [
     sure: "5 dk okuma",
     gorsel: "images/aliyev.jpeg",
     gorselAciklama: "",
+    galeri: [
+      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    ],
     metin: [
       "Uluslararası ilişkilerde \"ebedi dostluklar veya düşmanlıklar değil, kalıcı çıkarlar vardır\" kuralı, bugün Kafkasya hattında tüm çıplaklığıyla gözler önüne seriliyor. Uzun yıllar \"iki devlet, tek millet\" şiarıyla simgeleşen Türkiye-Azerbaycan ilişkileri, son dönemde geleneksel ezberlerin çok ötesinde, yeni ve sert bir jeopolitik sürece evriliyor. Bu dönüşümün merkezinde ise Bakü yönetiminin, özellikle ABD ve İsrail eksenine yönelik açık ve meydan okuyan hamleleri yer alıyor.",
       "## Aliyev’in Zihniyet Dünyası",
@@ -104,6 +120,10 @@ var HABERLER = [
     sure: "4 dk okuma",
     gorsel: "images/butik.JPG",
     gorselAciklama: "",
+    galeri: [
+      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    ],
     metin: [
       "Eskişehir Anadolu Üniversitesi’nde ihtiyaç sahibi öğrencilerin, kıyafet ihtiyaçlarını karşılayabilmeleri için rektörlük katkılarıyla, ‘Öğrenci Butiği, İş Gardırobu’ kuruldu. ‘Dolabınızda iyiliğe yer açın’ sloganıyla Anadolu Üniversitesi Öğrenci Merkezi’nde faaliyete başlayan Öğrenci Butiği’nde öğrenciler tarafından getirilen kullanılabilir durumdaki ikinci el giyim eşyaları ve aksesuarlar, ihtiyaç sahibi öğrencilerin hizmetine sunuluyor. Üniversite çalışanları da hiç kullanılmamış, yeni ürünlerle butiğe destek veriyor.",
       "Anadolu Üniversitesi Rektörlüğü, üniversitede eğitim gören ihtiyaç sahibi öğrencilere kıyafet desteğinde bulunmak amacıyla, şubat ayında ‘Öğrenci Butiği, İş Gardırobu’ projesini hayata geçirdi. ‘Dolabınızda iyiliğe yer açın’ sloganıyla Anadolu Üniversitesi Öğrenci Merkezi’nde faaliyete başlayan Öğrenci Butiği’ne öğrenciler tarafından getirilen kullanılabilir durumdaki ikinci el giyim eşyaları ve aksesuarlar, ihtiyaç sahibi öğrencilerin hizmetine sunuluyor. Üniversite çalışanları da yeni, kullanılmamış ürünlerle butiğe destek veriyor. Abiye kıyafetlerden takım elbiselere, spor giyimden iç çamaşıra kadar farklı kategoriden ürünleri öğrencilerle buluşturmayı amaçlayan proje çerçevesinde, 9 ayda 5 bin kıyafet butiğe teslim edildi. Tek seferde 7 farklı ürünün alınabildiği butikte şu ana kadar ise 3 bin kıyafet ihtiyaç sahibi öğrencilere ulaştırıldı.",
@@ -117,7 +137,7 @@ var HABERLER = [
       "Öğrenci butiğine kıyafet bağışı yaptığı sırada buradaki ürünleri çok beğendiğini ve butiğin kaliteli hizmet verdiğini söyleyen Gazetecilik Bölümü öğrencisi Tanju Güher ise şöyle konuştu: “Bu projeyi hem duyurudan gördüm hem de İletişim Fakültesi kantininde otururken el broşürlerine rastladım. Zor durumda kalmış birçok arkadaşım var, eskiden olsun, şimdi olsun. Bu da benim içimde nostaljik bir his yarattı ve bunu görünce buraya bağışta bulunmak istedim. ‘Dolabında iyiliğe yar aç’ sloganını duyunca içimde güzel bir his oluştu ve bu konuda hemen faaliyete geçtim. ‘Ben de bir şeyler yapmalıyım, bir şeyler bağışlamalıyım’ dedim. Öncelikle çok huzur doldum. Onun dışında bence bağış yapmak çok güzel bir his, herkes yapmalı. Buraya eşya getirdiğimde, burada beğendiğim birçok ürün oldu. Ceketler olsun, takım elbiseler ya da pantolonlar olsun, böyle göz gezdirdiğimde hepsi gözüme çok hoş geldi. O yüzden herkese tavsiye ederim almaları konusunda. ‘Dolabında iyiliğe yer aç’ sloganı kapsamında, herkesin ve özellikle de arkadaşlarımın buraya bağış yapmasını tavsiye ediyorum. Anadolu Üniversitesi’ne böyle bir fırsat sunduğu için teşekkür ediyorum.”"
     ]
   },
-{
+  {
     id: "haber-5",
     kategori: "YEREL",
     baslik: "Eskişehir’de Engelli Bireyler İçin Erişilebilirlik Sorunu",
@@ -127,6 +147,10 @@ var HABERLER = [
     sure: "4 dk okuma",
     gorsel: "images/Gemini_Generated_Image_2aq5942aq5942aq5.jpeg",
     gorselAciklama: "",
+    galeri: [
+      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    ],
     metin: [
       "Türkiye’de Ulusal Engelli Veri Sistemi’ne kayıtlı yaklaşık 2,5 milyon engelli birey bulunuyor. Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığının raporunda yer alan verilere göre sistemde kayıtlı kişi sayısı 2 milyon 511 bin 950 ancak bu sayı, kayıt sisteminde yer almayan tüm engelli bireyleri kapsamıyor olabilir.",
       "Engelli bireylerin şehir içinde rahat ve bağımsız hareket edebilmesi için kaldırımların, yaya geçitlerinin, toplu kullanım alanlarının ve işletme girişlerinin erişilebilir olması gerekiyor. Eskişehir’de yapılan gözlemler, bazı erişilebilirlik düzenlemelerinin bulunduğunu, ancak bazı noktalarda sorunların devam ettiğini gösteriyor.",
@@ -153,6 +177,10 @@ var HABERLER = [
     sure: "3 dk okuma",
     gorsel: "images/engelli 2.jpg",
     gorselAciklama: "",
+    galeri: [
+      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    ],
     metin: [
       "Engelli öğrencilerin üniversite eğitimine eşit koşullarda erişebilmesi, fiziksel erişilebilirliğin yanı sıra ders materyalleri, sınav düzenlemeleri ve akademik destek hizmetlerini de kapsıyor. Anadolu Üniversitesi’nde bu alanda sunulan destekler ve yürütülen çalışmalar, ilgili birimin yöneticisiyle yapılan görüşmede ele alınıyor.",
       "Eğitim hakkı, her öğrencinin eşit koşullarda öğrenim görebilmesini gerektiriyor. Ancak engelli öğrenciler, üniversite yaşamında bina girişlerinden ders materyallerine, sınav uygulamalarından kampüs içindeki ulaşım olanaklarına kadar farklı ihtiyaçlarla karşılaşabiliyor. Üniversitelerin bu ihtiyaçlara ne ölçüde yanıt verdiği, eğitimde fırsat eşitliğinin sağlanmasında önemli rol oynuyor.",
@@ -166,7 +194,7 @@ var HABERLER = [
       "Engelli öğrencilerin eğitim hakkından eşit biçimde yararlanabilmesi, sunulan desteklerin bireysel ihtiyaçlara ne ölçüde yanıt verdiğiyle yakından ilişkili. Anadolu Üniversitesi’nde yürütülen çalışmaların değerlendirilmesi, eğitimde fırsat eşitliğinin güçlendirilmesi ve erişilebilirliğin geliştirilmesi açısından önem taşıyor."
     ]
   },
-{
+  {
     id: "spor-medyasinda-altin-jenerasyon",
     kategori: "SPOR",
     baslik: "Spor Medyasına Altın Bir Jenerasyon Geliyor",
@@ -176,6 +204,10 @@ var HABERLER = [
     sure: "4 dk okuma",
     gorsel: "images/ajaja.png",
     gorselAciklama: "",
+    galeri: [
+      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    ],
     metin: [
       "Spor dünyasının nabzını tutan medya sektörü, son yıllarda dijitalleşmenin etkisiyle büyük bir dönüşüm geçiriyor. Bu dönüşümün en güçlü temsilcilerinden biri olarak sahneye çıkan \"Altın Jenerasyon\", spor haberciliğine yepyeni bir soluk getirdi. Sporun sadece maç skorlarından ve sahada alınan sonuçlardan ibaret olmadığını savunan tutkulu bir grup sporsever, 2024 yılının Haziran ayında bu yenilikçi platformun temellerini attı. Geleneksel medyanın paslanmış kalıplarını yıkmayı ve herkesin diline pelesenk olmuş tekdüze \"kurumsallık\" yapısının dışına çıkmayı hedefleyen ekip, yeni nesil bir spor dili oluşturmak amacıyla yayın hayatına başladı. Cesurca atılan bu ilk adım, aradan geçen kısa süreye rağmen bugün milyonlarca sporsevere dokunan devasa ve interaktif bir topluluğun doğmasına zemin hazırladı.",
       "Platformun temelinde, spora duyulan derin tutkuyu dijital çağın sunduğu sınırsız dinamiklerle harmanlamak yatıyor. Geleneksel ve monoton spor haberciliğinin ötesine geçmeyi amaçlayan Altın Jenerasyon, takipçilerine yüzeysel veriler sunmakla yetinmiyor. Bunun yerine, sporun perde arkasındaki görünmeyen dinamiklerini gün yüzüne çıkaran derinlemesine analizlerle \"Analitik Yaklaşım\" ilkesini benimsiyor. Klasik spor medyasının tekdüzeliğinden sıkılan okuyucular için interaktif ve dinamik içerikler üreterek \"Yeni Nesil Medya\" kavramının altını dolduruyor. Ayrıca, yayıncılıkta sıkça eleştirilen soğuk ve \"statik tarafsızlık\" kalkanının arkasına sığınmak yerine, her takımın ve rengin heyecanına samimiyetle ortak olabilen adil bir \"Objektif Bakış\"açısı sunuyorlar.",
@@ -194,6 +226,10 @@ var HABERLER = [
     sure: "4 dk okuma",
     gorsel: "images/engelli hanım.jpeg",
     gorselAciklama: "",
+    galeri: [
+      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    ],
     metin: [
       "ENGELLİ BİREYLERİN TOPLUMSAL YAŞAMA KATILIMINDA ERİŞİLEBİLİRLİK, İLETİŞİM VE EĞİTİM OLANAKLARI ÖNEMLİ BİR YER TUTUYOR. ANADOLU ÜNİVERSİTESİ ENGELLİLER ENSTİTÜSÜ’NDE GÖREV YAPAN MİNE YAVUZSOY, TOPLU TAŞIMADA YAŞADIĞI İLETİŞİM GÜÇLÜKLERİNİ ANLATARAK ENGELLİ İSTİHDAMININ ARTIRILMASI VE EĞİTİM OLANAKLARININ GELİŞTİRİLMESİ GEREKTİĞİNİ SÖYLEDİ",
       "Eskişehir’de engelli bireylerin günlük yaşamda karşılaştıkları sorunlar, toplumsal yaşama eşit katılım ve fırsat eşitliği açısından önem taşıyor. Ulaşım, iletişim, eğitim ve istihdam alanlarında yaşanan güçlükler, engelli bireylerin bağımsız yaşamlarını ve toplumsal hayata katılımlarını etkileyebiliyor. Erişilebilir ortamların oluşturulması, iletişim engellerinin azaltılması ve eğitim ile çalışma hayatında eşit fırsatların sağlanması, bu sorunların giderilmesinde önemli rol oynuyor.",
@@ -220,6 +256,15 @@ var HABERLER = [
     sure: "4 dk okuma",
     gorsel: "images/atahancavcar_45716_200229_DSCF6340.JPG",
     gorselAciklama: "",
+    galeri: [
+ { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan ASZ/FOTO (1).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan ASZ/FOTO (2).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan ASZ/FOTO (3).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan ASZ/FOTO (4).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan ASZ/FOTO (5).JPG", aciklama: "", oran: "4 / 3" },
+
+    ],
     metin: [
       "Türkiye’nin en geniş çaplı spor etkinliklerinden biri, Eskişehir’de Anadolu Üniversitesi ev sahipliğinde büyük bir coşkuyla gerçekleştirildi. Üniversitenin Öğrenci Kulüpleri Koordinatörlüğü’ne bağlı olarak faaliyet gösteren Sosyal Medya Kulübü tarafından 23-24 Ekim tarihlerinde Anadolu Park alanında düzenlenen \"Anadolu Spor Zirvesi\", Eskişehir ve İç Anadolu Bölgesi'nin bugüne kadar gördüğü en büyük ve kapsamlı spor organizasyonlarından biri olarak tarihe geçti.",
       "İki gün boyunca kampüsün dinamizmini spor dünyasının profesyonelliğiyle harmanlayan zirve, alanında uzman ve geniş kitlelerce tanınan birçok önemli ismi öğrencilerle bir araya getirdi. Spor medyası, kulüp yönetimi ve dijital yayıncılık gibi konuların derinlemesine ele alındığı oturumlara; usta spikerler Koray Koç ve Gökhan Abdik, Eskişehirspor Başkanı Ulaş Entok, Tiraj Ajans Kurucu Ortağı Hakan Eyüpoğlu, beIN Sports muhabiri Onur Çubukcu ve S Sport Plus yöneticilerinden Mehmet Çevikel katıldı. Sektörün önde gelen bu isimleri, tecrübelerini salonu dolduran genç iletişimcilere ve spor tutkunlarına aktarırken, spor ekosisteminin geleceği, dijitalleşme ve kriz yönetimi üzerine ufuk açıcı vizyonlar sundular.",
@@ -237,6 +282,8 @@ var HABERLER = [
     sure: "7 dk okuma",
     gorsel: "images/8e527231-anadoluuniversitesi2025.webp",
     gorselAciklama: "",
+    galeri: [
+    ],
     metin: [
       "Lisans eğitimini üç yıla indirme önerisi, hayata erken atılma ve tasarruf vaatleriyle gündemde; ancak ortaöğretimdeki hazırbulunuşluk açıkları, köklü üniversitelerin sessizliği ve temel bilimlerdeki derinleşme ihtiyacı bu tartışmayı basit bir takvim hesabının ötesine taşıyor. Dünya örneklerinden Türkiye’nin stratejik kalkınma belgelerine uzanan bu dosyada, süreyi kısaltma fikrinin arka planını ve yükseköğretimin asıl beka meselesini mercek altına aldık.",
       "Türkiye’de yükseköğretim üzerine ne zaman bir tartışma açılsa, söze genellikle tanıdık bir kıyaslamayla başlanır: \"İngiltere’de ve Avrupa’da üniversite üç yıl, bizde neden dört yıl?\" İlk bakışta son derece makul ve pratik görünen bu soru, gencin hayata bir yıl erken atılması ve aile bütçelerinin rahatlaması gibi güçlü vaatler barındırır. Ancak sadece üniversitenin çıkış kapısına odaklanmak, öğrencinin o kapıdan içeri nasıl bir donanımla girdiğini gözden kaçırmak anlamına gelir. Süre tartışmasını sağlıklı bir zemine oturtabilmek için önce dünyadaki farklı modellere, ardından da Türkiye’nin kendi eğitim fotoğrafına, güncel politika belgelerine ve gelecek vizyonuna yakından bakmak gerekir.",
@@ -248,7 +295,7 @@ var HABERLER = [
       "Türkiye’de ise tablo hem yapısal yönlendirme hem de hazırbulunuşluk açısından bu örneklerden ayrışmaktadır. On iki yıllık ortaöğretim sistemi, öğrenciye kendi içinde geçerli bir mesleki yetkinlik ya da akademik derinlik kazandırmaktan ziyade, yıllar süren merkezi sınav maratonuna (YKS) odaklanan bir hazırlık sürecine dönüşmüş durumdadır. Meslek liselerinin piyasa ile bağının zayıflaması ve toplumsal statü kaygıları nedeniyle, liseden mezun olan neredeyse her genç tek çıkış yolu olarak üniversite kapısına yönelmektedir.",
       "Buna bir de zihinsel beceri boyutunu eklemek gerekir. İktisatçı Prof. Dr. Asaf Savaş Akat’ın da bir değerlendirmesinde işaret ettiği gibi; temel eğitimimizde kâğıt üzerindeki rakamlar ve müfredat başlıkları gelişmiş ülkelerle benzer görünse de, gençlerimiz mekanik matematik problemlerini çözmede gösterdiği başarıyı çıkan sonucu anlamlandırma, yorumlama ve kritik etme basamaklarında gösterememektedir. Liseden eleştirel okuma ve analiz alışkanlığı eksik gelen öğrenci için üniversitenin ilk bir ya da iki yılı, fiilen lisedeki eksikleri kapatma ve akademik dile intibak etme süreci olarak işlemektedir. Nitekim son YKS verilerinde 40 soruluk Temel Matematik testinin 6,4 doğru ortalamasında kalması ve 249 yükseköğretim programına sıfır ya da eksi netle öğrenci yerleşebilmesi de üniversiteye girişteki bu hazırbulunuşluk tablosunu somut olarak doğrulamaktadır.",
       "## Tartışmada kim ne diyor?",
-      "Tartışmayı resmî politika gündemine taşıyan YÖK Başkanı Prof. Dr. Erol Özvar, 7 Kasım 2026 tarihli açıklamasında toplam on altı yıllık eğitim süresinin hayata atılma ve evlilik yaşını geciktirdiğini belirterek önemli bir çerçeve çizdi. Özvar; Avrupa’daki gibi ders sayısının altmıştan yirmi-yirmi beş bandına çekilmesi, birbirini tekrar eden derslerin ayıklanması ve lisans eğitiminin 180 AKTS kredisi içinde formüle edilerek üç yılda tamamlanması yönünde hazırlık yapıldığını duyurdu. Yükseköğretim yönetimi içinden bu yönde görüş bildiren isimlerden Milli Savunma Üniversitesi Rektörü Prof. Dr. Erhan Afyoncu da eğitim süresinin üç yıla indirilmesini savunurken; İTÜ Rektörü Prof. Dr. Hasan Mandal (26 Ekim 2025 tarihli değerlendirmesinde) öğrenme ortamı amfi dışına ve proje takımlarına taşındığında üç yıllık sürenin yeterli olabileceğini belirtmiş, ancak \"iş kitlesel eğitime gittkçe bunun imkânsız hale geleceği\" uyarısıyla kritik bir sınır çizmiştir.",
+      "Tartışmayı resmî politika gündemine taşıyan YÖK Başkanı Prof. Dr. Erol Özvar, 7 Kasım 2026 tarihli açıklamasında toplam on altı yıllık eğitim süresinin hayata atılma ve evlilik yaşını geciktirdiğini belirterek önemli bir çerçeve çizdi. Özvar; Avrupa’daki gibi ders sayısının altmıştan yirmi-yirmi beş bandına çekilmesi, birbirini tekrar eden derslerin ayıklanması ve lisans eğitiminin 180 AKTS kredisi içinde formüle edilerek üç yılda tamamlanması yönünde hazırlık yapıldığını duyurdu. Yükseköğretim yönetimi içinden bu yönde görüş bildiren isimlerden Milli Savunma Üniversitesi Rektörü Prof. Dr. Erhan Afyoncu da eğitim süresinin üç yıla indirilmesini savunurken; İTÜ Rektörü Prof. Dr. Hasan Mandal (26 Ekim 2025 tarihli değerlendirmesinde) öğrenme ortamı amfi dışına ve proje takımlarına taşındığında üç yıllık sürenin yeterli olabileceğini belirtmiş, ancak \"iş kitlesel eğitime gittkçe bunun imkânsız hale geleceği\" uyarısıyla kritik bir sınır çizmiştir.",
       "Karşı cephede ise hem kurumsal sendikal tepkiler hem de yükseköğretim araştırmacılarının yapısal uyarıları öne çıkıyor. Eğitim-Sen, 16 Kasım 2026 tarihli açıklamasında altyapı ve personel eksikleri giderilmeden süreyi kısaltmanın niteliği düşüreceğini vurgularken; yükseköğretim politikaları üzerine çalışmalarıyla bilinen Prof. Dr. Fatma Gök, Prof. Dr. Rıfat Okçabol, Prof. Dr. Kemal İnal ve eğitim yazarı Abbas Güçlü gibi isimlerin ortaklaştığı değerlendirmelerde dört temel itiraz dikkat çekiyor: liseden gelen okuduğunu anlama ve araştırma açıkları kapatılmadan süreyi kısaltmanın lise düzeyinde donanıma sahip mezunlar yaratacağı; ders sayısının azaltılmasıyla özellikle fen-edebiyat, iktisadi ve idari bilimler ile eğitim fakültelerinde kadro ve işlev daralması yaşanacağı; asıl sorunun dört yıllık süre değil plansız kapasite artışı, liyakat ve akademik özerklik olduğu ifade ediliyor. Tartışmanın felsefi arka planı ise yıllar önce Doç. Dr. Fikret Başkaya’nın \"kapısında üniversite yazan kurumların birer yüksek meslek okuluna dönüşmesi\" uyarısıyla işaret ettiği o temel ikilemi yeniden hatırlatıyor.",
       "## Önerinin arkasındaki akıl ve kurumsal sessizlik",
       "Bu önerinin neden bugün gündeme geldiğini anlamak için resmî planlama belgelerine ve yükseköğretimin toplumsal konumuna bakmak gerekir. Türkiye’nin en üst düzey strateji metni olan On İkinci Kalkınma Planı’nda (2024–2028) ve YÖK’ün kendi beş yıllık stratejik planında dahi standart lisans süresinin üç yıla indirileceğine dair açık bir madde yer almamaktadır. Planda öngörülen araçlar kontenjanların sektörel talebe göre ayarlanması ve kısa süreli mikro yeterliliklerle sınırlıyken, sürenin doğrudan kısaltılması gündemi; son dönemde öne çıkan kamu maliyesi tasarrufu, piyasaya hızlı işgücü sağlama ve evlilik yaşını öne çekmeye dayalı demografik kaygıların bir yansıması olarak okunmaktadır.",
@@ -262,7 +309,6 @@ var HABERLER = [
       "Lisede okuduğunu anlama, analiz etme ve eleştirel düşünme yetisi kazandırılmadan; mesleki eğitim güçlendirilip üniversite kapısındaki tek yönlü yığılma çözülmeden ve temel bilimlerde dünyayla yarışacak araştırma ekosistemleri kurulmadan takvim yaprağından bir yıl eksiltmek, eğitimdeki yapısal sorunları çözer mi yoksa mevcut zaafları yalnızca bir yıl öne mi çeker? Üç yıllık üniversite tartışmasının asıl düğümü, sürenin kısalığında değil, o sürenin üzerine inşa edileceği bilimsel temelin sağlamlığında yatmaktadır."
     ]
   },
-  
   {
     id: "haber-7",
     kategori: "EĞİTİM",
@@ -273,6 +319,14 @@ var HABERLER = [
     sure: "5 dk okuma",
     gorsel: "images/AKREDİTASYON.png",
     gorselAciklama: "",
+    galeri: [
+     { gorsel: "images/Yağmur Akreditasyon/FOTO (1).jpeg", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" },
+         { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" },
+     { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" },
+    ],
     metin: [
       "Anadolu Üniversitesi İletişim Bilimleri Fakültesi Gazetecilik Bölümü, İletişim Araştırmaları Derneği (İLAD) bünyesindeki İletişim Eğitimi Değerlendirme Akreditasyon Kurulu (İLEDAK) tarafından verilen iki yıllık akreditasyonun yenileme sürecine giriyor. Mart 2024’te yapılan başvuru, Temmuz 2024’teki Öz Değerlendirme Raporu (ÖDR) teslimi ve Aralık 2024’te gerçekleştirilen 2,5 günlük saha ziyaretinin ardından 12 Mart 2025’te iki yıl süreyle akredite edilen bölüm, 12 Mart 2027’de sona erecek ilk dönem öncesinde yeniden değerlendirme hazırlıklarını sürdürüyor.",
       "Fakültede akreditasyon sürecini başlatan ilk bölüm olan Gazetecilik Bölümü, bu süreçle birlikte müfredat yapısını, ders kredilerini ve ölçme-değerlendirme yöntemlerini standartlaştırdı. Bölüm yönetimi ve son sınıf öğrencileri, geride kalan süreci hem akademik işleyiş hem de mesleki kazanımlar açısından değerlendirdi.",
@@ -293,7 +347,6 @@ var HABERLER = [
       "Akreditasyonun ilk başvurularda genellikle iki yıllık verildiğini, ardından yapılan yenileme değerlendirmesiyle sürenin üç yıl daha uzatılmasını öngördüklerini aktaran Dr. Öğr. Üyesi Simge Süllü Durul, dört ila beş yıllık bir birikime sahip olan akademik kadronun sürece tamamen hâkim olduğunu ve yeni denetime hazır olduklarını vurguladı. Prof. Dr. Haluk Birsen de üniversitenin kurumsal akreditasyon sürecini tamamlamasının ardından fakültedeki diğer bölümlerin de önümüzdeki yıldan itibaren başvuruya hazırlandığını belirterek, Gazetecilik Bölümünün edindiği deneyimle diğer bölümlere rehberlik edeceğini ifade etti."
     ]
   },
-  
   {
     id: "haber-8",
     oncelikli: true,
@@ -305,6 +358,9 @@ var HABERLER = [
     sure: "6 dk okuma",
     gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG",
     gorselAciklama: "",
+    galeri: [
+
+    ],
     metin: [
       "Anadolu Üniversitesi ev sahipliğinde, T.C. Kültür ve Turizm Bakanlığı Sinema Genel Müdürlüğü desteğiyle İletişim Bilimleri Fakültesi ve Kurumsal İletişim Koordinatörlüğü tarafından bu yıl 23’üncüsü düzenlenen Eskişehir Uluslararası Film Festivali’nin açılış galası yapıldı. Törene Anadolu Üniversitesi Rektörü Prof. Dr. Yusuf Adıgüzel, Rektör Yardımcısı Prof. Dr. Erkan Erdemir, Rektör Danışmanı ve İletişim Bilimleri Fakültesi Dekanı Prof. Dr. Barış Kılınç, Rektör Danışmanı Prof. Dr. Mustafa Bostancı, Festival Yönetmeni Prof. Dr. Sırrı Serhat Serter, Genel Sekreter Ecevit Öksüz, Yönetmen ve Yapımcı Biket İlhan, Oyuncu Nilüfer Aydan, Türkiye Film Araştırmalarında Yeni Yönelimler Konferansı Kurucusu ve Baş Organizatörü Prof. Dr. Deniz Bayrakdar, Eti Global CEO’su Ercan Öz, festival sponsorları, öğrenciler ve sinemaseverler katıldı. Üç yıl aradan sonra geçen yıl yeniden başlayan festival kapsamında bu yıl 34 farklı ülkeden 55 film sekiz gün boyunca izleyicilerle buluşacak.",
       "## Festival Geçmişi Ve Kent Kültürünün Önemi Vurgulandı",
@@ -328,7 +384,6 @@ var HABERLER = [
       "Yüksek lisans öğrencisi İrem Karahan ise festivalden yüksek lisans hocaları ve İletişim Bilimleri Fakültesi Dekan Yardımcısı Sırrı Serhat Serter aracılığıyla haberdar olduğunu belirtti. Arkadaşlarıyla birlikte açılışa katıldığını ve festivalin ilerleyen günlerinde de yeniden film izlemeye gelmeyi planladığını söyleyen Karahan, “Açılışa arkadaşlarımla geldim, sonraki günlerde de yine arkadaşlarımla birlikte gelmeyi düşünüyoruz” diye konuştu. Programdaki yapım ve etkinliklere yönelik beklentisini de dile getiren Karahan, “Özellikle beklediğim film Muhtar; Yeşim Ustaoğlu'nun söyleşisine gelmek istiyorum, en çok onu bekliyorum diyebilirim” ifadelerini kullandı. Öğrencilerin hem ekip içinde yer alması hem de film ve söyleşi programlarını yakından takip etmesi, festivalin üniversite yaşamıyla kurduğu bağı ortaya koydu."
     ]
   },
-  
   {
     id: "haber-9",
     oncelikli: true,
@@ -340,6 +395,23 @@ var HABERLER = [
     sure: "6 dk okuma",
     gorsel: "images/EFF AÇILIŞ.png",
     gorselAciklama: "",
+    galeri: [
+
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Anadolu Üniversitesi İletişim Bilimleri Fakültesi Dekan Yardımcısı ve Festival Yönetmeni Prof. Dr. Sırrı Serhat Serter.JPG", aciklama: "Anadolu Üniversitesi İletişim Bilimleri Fakültesi Dekan Yardımcısı ve Festival Yönetmeni Prof. Dr. Sırrı Serhat Serter", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Anadolu Üniversitesi İletişim Bilimleri Fakültesi Dekanı ve Rektör Danışmanı Prof. Dr. Barış Kılınç.JPG", aciklama: "Anadolu Üniversitesi İletişim Bilimleri Fakültesi Dekanı ve Rektör Danışmanı Prof. Dr. Barış Kılınç", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Anadolu Üniversitesi Rektörü Prof. Dr. Yusuf Adıgüzel.JPG", aciklama: "Anadolu Üniversitesi Rektörü Prof. Dr. Yusuf Adıgüzel.JPG", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Anadolu Üniversitesi Rektörü Yusuf Adıgüzel, Eti Global CEO_su Ercan Öz_e Plaketini Verirken.JPG", aciklama: "Anadolu Üniversitesi Rektörü Yusuf Adıgüzel, Eti Global CEO_su Ercan Öz_e Plaketini Verirken", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Bilnet Eskişehir Kurucu Temsilcisi Dr. Ayşe Serter_e Ödül Verilirken.JPG", aciklama: "Bilnet Eskişehir Kurucu Temsilcisi Dr. Ayşe Serter_e Ödül Verilirken.JPG", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/EFF Toplu Fotoğraf.JPG", aciklama: "EFF Toplu Fotoğraf", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Eskişehir Uluslararası Film Festivali Jüri Heyet Kurul Üyesi Özgür Çalışkan Biket İlhan_a Ödülünü Verirken.JPG", aciklama: "Eskişehir Uluslararası Film Festivali Jüri Heyet Kurul Üyesi Özgür Çalışkan Biket İlhan_a Ödülünü Verirken", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Festival Yönetmeni Sırrı Serhat Serter Sponsorlara Plaketlerini Takdim Ederken.JPG", aciklama: "Festival Yönetmeni Sırrı Serhat Serter Sponsorlara Plaketlerini Takdim Ederken", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Festival Yönetmeni Sırrı Serhat Serter Sponsorlara Plaketlerini Takdim Ederken 3.JPG", aciklama: "Festival Yönetmeni Sırrı Serhat Serter Sponsorlara Plaketlerini Takdim Ederken", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Sinema Oyuncusu Nilüfer Aydan.JPG", aciklama: "Sinema Oyuncusu Nilüfer Aydan", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Sinema ve Televizyon Öğrencisi Nesil Jannet Bilgeç.JPG", aciklama: "Sinema ve Televizyon Öğrencisi Nesil Jannet Bilgeç", oran: "4 / 3" },
+      { gorsel: "images/Yağmur EFF AÇILIŞ/Yönetmen Biket İlhan Konuşma Yaparken.JPG", aciklama: "Yönetmen Biket İlhan Konuşma Yaparken", oran: "4 / 3" },
+   
+    ],
     metin: [
       "Anadolu Üniversitesi İletişim Bilimleri Fakültesi tarafından 19-27 Kasım 2026 tarihleri arasında düzenlenen 23. Eskişehir Uluslararası Film Festivali, dünya ve Türkiye sinemasının güncel örneklerini, sektör profesyonellerinin katıldığı atölyeleri ve akademik etkinlikleri sinemaseverlerle bir araya getirdi.",
       "Anadolu Üniversitesi İletişim Bilimleri Fakültesinin ev sahipliğinde bu yıl 23'üncüsü gerçekleştirilen Eskişehir Uluslararası Film Festivali, 19 Kasım Perşembe günü Sinema Anadolu'da düzenlenen açılış töreni ve 500 Mil (500 Miles) filminin gösterimiyle başladı. Dokuz gün süren organizasyonda uluslararası festivallerde öne çıkan güncel filmler, Türkiye sineması örnekleri, belgeseller, canlandırmalar, kısa film seçkileri ve sinema klasikleri izleyiciyle buluştu.",
@@ -360,7 +432,6 @@ var HABERLER = [
       "Etkinliğin tek seanslık bir deneyim olduğuna dikkat çeken Serter, müziğin o an doğaçlama icra edilmesi nedeniyle gösterimin tekrar edilemez bir değer taşıdığını belirtti. Cangöz ise yüz yıllık bir filmin canlı müzik eşliğinde sunulmasına ilişkin, \"Yüz yıllık bir filmi bugün aynı salonda izlerken müziğin o anda nasıl şekilleneceğini ve filmin ritmini nasıl değiştireceğini; izleyicilerin deneyimini merak ediyorum\" sözleriyle etkinliğin izleyici deneyimi açısından taşıdığı öneme işaret etti."
     ]
   },
-  
   {
     id: "haber-10",
     oncelikli: true,
@@ -370,8 +441,14 @@ var HABERLER = [
     yazar: "Yağmur Özmen",
     tarih: "3 Aralık 2026",
     sure: "4 dk okuma",
-    gorsel: "images/Kör Gece Film Yönetmen ve Oyuncularıyla Söyleşi 1.png",
+    gorsel: "images/Kör Gece Film Yönetmen ve Oyuncularıyla Söyleşi 1.png",
     gorselAciklama: "",
+    galeri: [
+      { gorsel: "images/Yağmur Kör Gece/Kör Gece Film Yönetmen ve Oyuncularıyla Söyleşi.JPG", aciklama: "Kör Gece Film Yönetmen ve Oyuncularıyla Söyleşi", oran: "4 / 3" },
+      { gorsel: "images/Yağmur Kör Gece/Kör Gece Film Yönetmen ve Oyuncularıyla Söyleşi 1.JPG", aciklama: "Kör Gece Film Yönetmen ve Oyuncularıyla Söyleşi ", oran: "4 / 3" },
+        { gorsel: "images/Yağmur Kör Gece/Kör Gece Film Yönetmen ve Oyuncularıyla Söyleşi 2.JPG", aciklama: "Kör Gece Film Yönetmen ve Oyuncularıyla Söyleşi", oran: "4 / 3" },
+      { gorsel: "images/Yağmur Kör Gece/Kör Gece Filmi Oyuncusu Hacı Ali Konuk.JPG", aciklama: "Kör Gece Filmi Oyuncusu Hacı Ali Konuk", oran: "4 / 3" },
+    ],
     metin: [
       "23. Eskişehir Uluslararası Film Festivali kapsamında düzenlenen söyleşide, “Kör Gece” filminin yönetmeni Reis Çelik ile oyuncuları İştar Gökseven, Mustafa Kaçar ve Hacı Ali Konuk izleyici karşısına çıktı. Etkinlikte 12 Eylül döneminin kadınlar üzerindeki etkileri, filmin anlatım dili, çekim süreci ve festivallerin işleyişi üzerine görüşler paylaşıldı.",
       "Yönetmen Reis Çelik, “Lal Gece” ile başlayıp “Kör Gece” ile süren ve “Sağır Gece” ile tamamlanacak üçlemenin tek gece ve tek mekân kuralıyla kurgulandığını aktardı. Dilsizlik, körlük ve sağırlık üzerinden toplumsal sessizliğe işaret eden Çelik, hikâyenin merkezine bir kadın karakteri yerleştirmelerinin gerekçesini 12 Eylül'ün kadınlar üzerindeki yıkıcı etkisine dayandırdı. Çelik, \"12 Eylül’ün işkencesini, baskısını ve travmalarını daha çok erkekler üzerinden anlattık. Oysa gerçekten 12 Eylül’ün çok deforme ettiği ve perişan ettiği bir yapı var; o da kadınlardır\" ifadelerini kullandı.",
@@ -393,6 +470,14 @@ var HABERLER = [
     sure: "3 dk okuma",
     gorsel: "images/atahancavcar_45716_212742_WhatsApp Image 2026-11-03 at 12.16.21 (1).jpeg",
     gorselAciklama: "",
+    galeri: [
+  { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan Balkan/FOTO (1).jpeg", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan Balkan/FOTO (2).jpeg", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan Balkan/FOTO (3).jpeg", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan Balkan/FOTO (4).jpeg", aciklama: "", oran: "4 / 3" },
+ 
+    ],
     metin: [
       "Anadolu Üniversitesi Rektörlüğü, okul bünyesinde faaliyet gösteren öğrenci kulüplerinin başkan ve başkan yardımcıları için dört ülkeyi kapsayan kapsamlı bir Balkan turu düzenledi. 28 Ekim akşamı Eskişehir’den başlayan ve tarihi coğrafyalarda kültürel bir keşfe dönüşen organizasyon, 3 Kasım gecesi kafilenin kente dönmesiyle başarıyla tamamlandı.",
       "## 29 Ekim’de Ata’nın Evine Ziyaret",
@@ -414,6 +499,14 @@ var HABERLER = [
     sure: "3 dk okuma",
     gorsel: "images/demetçayir_74782_215255_DSC_4860.JPG",
     gorselAciklama: "",
+    galeri: [
+    { gorsel: "images/Demet Aileden Kalan/FOTO (1).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Aileden Kalan/FOTO (2).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Aileden Kalan/FOTO (3).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Aileden Kalan/FOTO (4).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Aileden Kalan/FOTO (5).JPG", aciklama: "", oran: "4 / 3" },
+     
+    ],
     metin: [
       "Eskişehir’de Anadolu Üniversitesi öğrencileri, sürdürülebilirliğin önemini vurgulayan ‘Ailemden kaldı’ projesiyle eski giysileri sergiledi. Sergiyi ziyaret edenler, cep telefonuyla karekod okutarak kıyafetlerin hikayelerini sesli olarak dinledi.",
       "Anadolu Üniversitesi İletişim Bilimleri Fakültesi öğrencileri, sürdürülebilirliğin önemini vurgulama amacıyla hazırladıkları ‘Ailemden kaldı’ projesiyle giyilmeyen, ailelerinden kalan, ikinci el dükkanlarından satın aldıkları ve takas pazarından alınan kıyafetleri sergiledi. Sergiye konulan kıyafetlerin, gerçek ve kurmaca hikayeleri seslendirme sanatçıları tarafından okunarak, dijital ortamda karekod haline getirildi. Sergiyi ziyaret edenler bir yandan kıyafetleri incelerken diğer yandan cep telefonuyla okuttukları karekodlar aracılığıyla giysilerin hikayelerini dinledi.",
@@ -423,7 +516,7 @@ var HABERLER = [
       "Sosyal medyada sürdürülebilirlik ve çevre dostu yaşam hakkında içerik üreten Merve Boz, aile yadigarı ürünlerin, hikayelerle sergilenmesinin dikkat çekici olduğunu söyledi. Boz, \"Burada çok güzel, aile yadigarı eşyalar mevcut. Bu projede her eşyanın hikayesi seslendirilmiş. Sergiyi gezenler karekod okutarak bu eşyaların hikayelerini dinleyecekler. Çok güzel bir sergi olmuş. Gezerken çok güzel hisler uyandırdı ve eski anılarımı hatırlattı\" diye konuştu."
     ]
   },
- {
+  {
     id: "haber-13",
     kategori: "KÜLTÜR SANAT",
     baslik: "Siyah Kumaş Üzerine Asitle Yaptığı Resimler ile 'Görünmeyeni Görünür' Hale Getiriyor",
@@ -433,6 +526,13 @@ var HABERLER = [
     sure: "5 dk okuma",
     gorsel: "images/demetçayir_74782_215258_DSC_1836.JPG",
     gorselAciklama: "",
+    galeri: [
+{ gorsel: "images/Demet Siyah Kumaş/FOTO (1).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Siyah Kumaş/FOTO (2).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Siyah Kumaş/FOTO (3).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Siyah Kumaş/FOTO (4).JPG", aciklama: "", oran: "4 / 3" },
+   
+    ],
     metin: [
       "Eskişehir Anadolu Üniversitesi Güzel Sanatlar Fakültesi Resim Bölümü'nden mezun olan Nurdan Unus, deneysel çalışmalara başlayarak moda sektöründe kullanılan 'asit ile yüzey dekorasyon' tekniğini sanatına taşıdı. Siyah kumaşı tuval olarak kullanan ve fırçasını aside batırıp, kumaşın üzerine zihnindeki imgeleri aktaran Unus'un çalışmaları, kumaşın kurumasına bağlı olarak 3 saat ile 7 gün arası 'görünmeyi görünür' kılıyor.",
       "İstanbul'da doğup büyüyen Nurdan Unus'un, çocuk yaşlarda resme olan merakı ailesinin dikkatini çekti. Ailesinin yeteneğini fark etmesi ile güzel sanatlar bölümüne yönlendirilen Unus, Edirne Hasan Ali Rıza Güzel Sanatlar Lisesi'nde yatılı eğitim gördü. Üniversite eğitimi için geldiği Eskişehir Anadolu Üniversitesi Güzel Sanatlar Fakültesi Resim Bölümü'nü bitiren, pedagojik formasyon eğitimi süren Unus, 4 yıl önce resim alanında deneysel çalışmalara başladı. Eşine az rastlanan bir teknik ile siyah kumaşı asit ile buluşturan Unus, evlerde kullanılan temizlik malzemelerinin ham maddesiyle kumaşı ağartarak, çeşitli çalışmalara imza atıyor. Siyah kumaşı tuval olarak kullanan ve fırçasını aside batırıp, kumaşın üzerine zihnindeki imgeleri aktaran Unus'un çalışmaları, kumaşın kurumasına bağlı olarak 3 saat ile 7 günü buluyor. Moda sektöründe kullanılan 'asit ile yüzey dekorasyon' tekniğini sanatına taşıyan ve siyah kumaşı, evlerde kullanılan temizlik malzemelerinin ham maddesi asitle ağartan Unus, geçmişindeki yatılı okul ve yurt hayatının kendisinde mekanı sorgulattığını ve sanatını etkilediğini, Deleuze'un felsefesi ile tanıştıktan sonra da sanatını kendi hikayesiyle özleştirdiğini söyledi. Bu tekniği kullanan ender isimlerden biri olduğunu belirten Unus; sanat alanında ilerlemeyi, görünürlüğü artmış bir sanatçı olmayı ve bu özel tekniği yaygınlaştırmak istediğini ifade etti.",
@@ -446,8 +546,6 @@ var HABERLER = [
       "Yurt içi ve yurt dışındaki sergilerde eserlerini sanatseverlerin beğenisine sunan Unus, \"Çalışmalarımı kendi kişisel sergilerim ya da katıldığım uluslararası fuarlarda sergiliyorum. İlgi oldukça fazla çünkü bu deneysel ve çok karşılaşılmayan bir teknik. Bu yüzden izleyicilerden olumlu, güzel dönüşler alıyorum. Güzel sanatlar lisesi ve lisans eğitimini tamamlamış birisi olarak hedefim, sanat alanında ilerlemek ve görünürlüğü artmış bir sanatçı olmak\" diye konuştu."
     ]
   },
-  
-  
   {
     id: "haber-14",
     kategori: "EĞİTİM",
@@ -458,6 +556,17 @@ var HABERLER = [
     sure: "4 dk okuma",
     gorsel: "images/pinarkarakaya_92598_210089_IMG_0001.jpeg",
     gorselAciklama: "",
+    galeri: [
+     { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "", aciklama: "", oran: "4 / 3" }
+    ],
     metin: [
       "Anadolu Üniversitesi İletişim Bilimleri Fakültesi Gazetecilik Bölümüne yeni öğrenci affı kapsamında 13 başvuru yapıldı. 2022 yılında çıkarılan önceki aftan yararlanarak üniversiteye dönen öğrencilerin yalnızca yüzde 15,8'i mezun olabildi. Yeni düzenleme, eğitim hayatını yarıda bırakan öğrencilere yeniden üniversiteye dönme fırsatı sunuyor.",
       "Üniversite eğitimini çeşitli nedenlerle yarıda bırakmak zorunda kalan öğrenciler için yeni öğrenci affı düzenlemesi yürürlüğe girdi. 9 Ağustos 2026 tarihinde Resmî Gazete'de yayımlanan 7592 sayılı Kanun ile üniversitelerle ilişiği kesilen öğrencilere yeniden öğrenim hakkı tanındı. Düzenleme Anadolu Üniversitesinde de başvurularla karşılık buldu. Anadolu Üniversitesi İletişim Bilimleri Fakültesi Gazetecilik Bölümüne af kapsamında 13 yeni kayıt başvurusu yapıldı. Konuyla ilgili Anadolu Üniversitesi İletişim Bilimleri Fakültesi Öğrenci İşleri biriminden Serap Yıldırım ile görüşüldü.",
@@ -472,4 +581,43 @@ var HABERLER = [
     ]
   },
   
+  {
+    id: "haber-15",
+    kategori: "YAŞAM",
+    baslik: "Dövme uygulamasında hijyen önem taşıyor",
+    ozet: "Dövme uygulamasında kullanılan malzemeler, hijyen koşulları ve işlem sonrası bakım, cilt sağlığını doğrudan etkiliyor.",
+    yazar: "Pınar Karakaya",
+    tarih: "10 Aralık 2026",
+    sure: "5 dk okuma",
+    gorsel: "images/Pınar Dövme/fotoğraf7.JPG",
+    gorselAciklama: "",
+    galeri: [
+      { gorsel: "images/Pınar Dövme/fotoğraf1.JPG", aciklama: "Dövme uygulaması, uygun çalışma ortamının hazırlanmasıyla başlıyor. Stüdyoda kullanılan ekipmanlar ve çalışma alanının temizliği, hijyen koşullarının sağlanmasında önemli rol oynuyor.", oran: "4 / 3" },
+      { gorsel: "images/Pınar Dövme/fotoğraf2.JPG", aciklama: "Dövme işleminde kullanılan malzemeler, uygulamanın temel parçalarını oluşturuyor. İğneler, boya kapları ve diğer ekipmanların hijyen kurallarına uygun şekilde hazırlanması gerekiyor.", oran: "4 / 3" },
+      { gorsel: "images/Pınar Dövme/fotoğraf3.JPG", aciklama: "Dövme tasarımına göre farklı renk ve tonlarda mürekkepler kullanılıyor. Dövme sanatçısı Hakan Solayasam, kullandıkları boyaların dünya çapında tanınan markalara ait olduğunu belirtiyor. Boya markasının ve tonlarının ise yapılacak modele göre değiştiğini ifade ediyor.", oran: "4 / 3" },
+      { gorsel: "images/Pınar Dövme/fotoğraf4.JPG", aciklama: "Dövme sanatçısı, işlem öncesinde eldiven giyerek hijyen hazırlığını tamamlıyor. Solayasam'ın aktardığına göre bir işlem sırasında yaklaşık yarım paket eldiven kullanılıyor. İğne uçları ve mürekkep kapları her müşteri için ayrı tutuluyor.", oran: "4 / 3" },
+      { gorsel: "images/Pınar Dövme/fotoğraf5.JPG", aciklama: "Dövme yaptıracak kişinin işlem boyunca bulunduğu sedye, uygulama alanının önemli parçalarından birini oluşturuyor. Çalışma alanı her işlem öncesinde ve sonrasında dezenfekte ediliyor.", oran: "4 / 3" },
+      { gorsel: "images/Pınar Dövme/fotoğraf6.JPG", aciklama: "Dövme sanatçısı, seçilen tasarımı cilt üzerine uygulamaya başlıyor. Bu işlem sırasında dövme iğnesi aracılığıyla boya, derinin üst tabakasının altındaki dermis tabakasına yerleştiriliyor.", oran: "4 / 3" },
+      { gorsel: "images/Pınar Dövme/fotoğraf7.JPG", aciklama: "13 yıldır dövme sanatçılığı yapan Solayasam, her cilt bölgesine dövme uygulamadıklarını belirtiyor. Yanık deri üzerine ve yeni ameliyat izi bulunan bölgelere dövme yapmadıklarını ifade eden Solayasam, 18 yaş altındaki kişilere de uygulama gerçekleştirmediklerini söylüyor.", oran: "4 / 3" },
+      { gorsel: "images/Pınar Dövme/fotoğraf8.JPG", aciklama: "Dövme işleminin tamamlanmasının ardından uygulama yapılan bölge temizleniyor. Solayasam, işlem sonrasındaki bakımın dövmenin iyileşme sürecinde önemli olduğunu vurguluyor.", oran: "4 / 3" },
+      { gorsel: "images/Pınar Dövme/fotoğraf9.JPG", aciklama: "Hakan Solayasam, işlemden sonraki ilk 3-4 gün boyunca duş alınmamasını, sıcak ortamlardan ve güneş ışığından uzak durulmasını önerdiklerini aktarıyor. Bakım için Bepanthol Tattoo ürününü tavsiye ettiklerini belirten Solayasam, dövmenin gün içerisinde kurudukça temizlenip bakım ürününün yeniden uygulanması gerektiğini söylüyor.", oran: "4 / 3" }
+    ],
+    metin: [
+      "Dövme uygulamasında kullanılan malzemeler, hijyen koşulları ve işlem sonrası bakım, cilt sağlığını doğrudan etkiliyor.",
+      "Vücuda kalıcı desenler kazandıran dövme, günümüzde estetik görünümün ve kişisel ifadenin bir parçası olarak tercih ediliyor. Ancak dövme yaptırmak yalnızca bir tasarım seçmekten ibaret değil. Uygulama sırasında kullanılan malzemelerin temizliği, ekipmanların sterilizasyonu ve işlem sonrasındaki bakım süreci cilt sağlığı açısından büyük önem taşıyor. İyi temizlenmemiş ekipmanlar hepatit B, hepatit C ve MRSA gibi enfeksiyonların bulaşmasına neden olabiliyor. Üstelik mürekkep şişeleri kapalı olsa veya etiketlerinde steril olduğu belirtilse bile mikrobiyal bulaşma riski tamamen ortadan kalkmıyor. Dövme stüdyosunda hijyen, uygulamanın her aşamasında dikkat edilmesi gereken temel unsurlar arasında yer alıyor. Her işlemde yaklaşık yarım paket eldiven kullanılması, iğne uçlarının ve mürekkep kaplarının kişiye özel olması, işlem öncesinde ve sonrasında çalışma ortamının dezenfekte edilmesi bu sürecin önemli parçalarını oluşturuyor. Peki, dövme yapılırken hangi aşamalardan geçiliyor ve cilt sağlığını korumak için nelere dikkat edilmesi gerekiyor?",
+      "Dövme uygulaması, uygun çalışma ortamının hazırlanmasıyla başlıyor. Stüdyoda kullanılan ekipmanlar ve çalışma alanının temizliği, hijyen koşullarının sağlanmasında önemli rol oynuyor.",
+      "Dövme işleminde kullanılan malzemeler, uygulamanın temel parçalarını oluşturuyor. İğneler, boya kapları ve diğer ekipmanların hijyen kurallarına uygun şekilde hazırlanması gerekiyor.",
+      "Dövme tasarımına göre farklı renk ve tonlarda mürekkepler kullanılıyor. Dövme sanatçısı Hakan Solayasam, kullandıkları boyaların dünya çapında tanınan markalara ait olduğunu belirtiyor. Boya markasının ve tonlarının ise yapılacak modele göre değiştiğini ifade ediyor.",
+      "Dövme sanatçısı, işlem öncesinde eldiven giyerek hijyen hazırlığını tamamlıyor. Solayasam'ın aktardığına göre bir işlem sırasında yaklaşık yarım paket eldiven kullanılıyor. İğne uçları ve mürekkep kapları her müşteri için ayrı tutuluyor.",
+      "Dövme yaptıracak kişinin işlem boyunca bulunduğu sedye, uygulama alanının önemli parçalarından birini oluşturuyor. Çalışma alanı her işlem öncesinde ve sonrasında dezenfekte ediliyor.",
+      "Dövme sanatçısı, seçilen tasarımı cilt üzerine uygulamaya başlıyor. Bu işlem sırasında dövme iğnesi aracılığıyla boya, derinin üst tabakasının altındaki dermis tabakasına yerleştiriliyor.",
+      "13 yıldır dövme sanatçılığı yapan Solayasam, her cilt bölgesine dövme uygulamadıklarını belirtiyor. Yanık deri üzerine ve yeni ameliyat izi bulunan bölgelere dövme yapmadıklarını ifade eden Solayasam, 18 yaş altındaki kişilere de uygulama gerçekleştirmediklerini söylüyor.",
+      "Dövme işleminin tamamlanmasının ardından uygulama yapılan bölge temizleniyor. Solayasam, işlem sonrasındaki bakımın dövmenin iyileşme sürecinde önemli olduğunu vurguluyor.",
+      "Hakan Solayasam, işlemden sonraki ilk 3-4 gün boyunca duş alınmamasını, sıcak ortamlardan ve güneş ışığından uzak durulmasını önerdiklerini aktarıyor. Bakım için Bepanthol Tattoo ürününü tavsiye ettiklerini belirten Solayasam, dövmenin gün içerisinde kurudukça temizlenip bakım ürününün yeniden uygulanması gerektiğini söylüyor.",
+      "Dövme, estetik bir tercih olmasının yanında cilt sağlığı açısından da dikkat gerektiren bir uygulama olarak öne çıkıyor. Uygulama öncesinde hijyen koşullarının sağlanması ve işlem sonrasında doğru bakımın yapılması, dövme sürecinin önemli aşamalarını oluşturuyor."
+    ]
+  },
+
 ];
+
+

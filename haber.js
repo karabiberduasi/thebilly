@@ -80,4 +80,65 @@ document.addEventListener('DOMContentLoaded', function () {
       elDiger.appendChild(itemDiv);
     });
   }
+  // 8. Habere Ait Foto Galeri (Sağ Sütundaki #h-galeri-wrapper Alanı)
+  var elGaleriWrapper = document.getElementById('h-galeri-wrapper');
+  var elGaleri = document.getElementById('h-galeri');
+
+  if (elGaleriWrapper && elGaleri && Array.isArray(haber.galeri) && haber.galeri.length > 0) {
+    elGaleriWrapper.style.display = 'block';
+    elGaleri.innerHTML = '';
+
+    // Ana önizleme sahnesi
+    var sahne = document.createElement('div');
+    sahne.className = 'story-gallery__stage';
+
+    var aciklamaEl = document.createElement('p');
+    aciklamaEl.className = 'story-gallery__caption';
+
+    var thumbs = document.createElement('div');
+    thumbs.className = 'story-gallery__thumbs';
+
+    var aktifIndex = 0;
+
+    function galeriGoster(idx) {
+      aktifIndex = idx;
+      var item = haber.galeri[idx];
+      var src = typeof item === 'string' ? item : item.gorsel;
+      var cap = typeof item === 'string' ? '' : (item.aciklama || '');
+
+      sahne.style.backgroundImage = 'url("' + src + '")';
+      aciklamaEl.textContent = cap;
+
+      var tumThumb = thumbs.querySelectorAll('button');
+      tumThumb.forEach(function (b, i) {
+        b.classList.toggle('is-active', i === idx);
+      });
+    }
+
+    haber.galeri.forEach(function (item, idx) {
+      var src = typeof item === 'string' ? item : item.gorsel;
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'story-gallery__thumb';
+      btn.style.backgroundImage = 'url("' + src + '")';
+      btn.setAttribute('aria-label', (idx + 1) + '. fotoğrafı göster');
+      btn.addEventListener('click', function () {
+        galeriGoster(idx);
+      });
+      thumbs.appendChild(btn);
+    });
+
+    // Fotoğraf sayfasına yönlendiren bağlantı (O habere filtrelenmiş şekilde)
+    var arsivLink = document.createElement('a');
+    arsivLink.href = 'fotograf.html?haber=' + haber.id;
+    arsivLink.className = 'story-gallery__all-link';
+    arsivLink.textContent = 'Fotoğraf galerisinde gör (' + haber.galeri.length + ') →';
+
+    elGaleri.appendChild(sahne);
+    elGaleri.appendChild(aciklamaEl);
+    elGaleri.appendChild(thumbs);
+    elGaleri.appendChild(arsivLink);
+
+    galeriGoster(0);
+  }
 });

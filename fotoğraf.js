@@ -1,6 +1,42 @@
 document.addEventListener('DOMContentLoaded', function () {
   var host = document.getElementById('icerik');
-  if (!host || typeof FOTOGRAFLAR === 'undefined' || !FOTOGRAFLAR.length) return;
+  if (!host) return;
+
+  var params = new URLSearchParams(window.location.search);
+  var filtreHaberId = params.get('haber');
+
+  // 1. Tüm fotoğrafları tek havuzda topla (Haber galerileri + Bağımsız fotoğraflar)
+  var tumFotograflar = [];
+
+  if (typeof HABERLER !== 'undefined' && Array.isArray(HABERLER)) {
+    HABERLER.forEach(function (h) {
+      if (h.id === 'manset' || !Array.isArray(h.galeri)) return;
+      if (filtreHaberId && h.id !== filtreHaberId) return;
+
+      h.galeri.forEach(function (g) {
+        var src = typeof g === 'string' ? g : g.gorsel;
+        if (!src) return;
+        tumFotograflar.push({
+          baslik: (typeof g === 'object' && g.aciklama) ? g.aciklama : h.baslik,
+          yazar: h.yazar || 'The Billy',
+          tarih: h.tarih || '',
+          oran: (typeof g === 'object' && g.oran) ? g.oran : '4 / 3',
+          gorsel: src,
+          haberId: h.id,
+          haberBaslik: h.baslik
+        });
+      });
+    });
+  }
+
+  // Eğer spesifik bir haber filtresi yoksa bağımsız FOTOGRAFLAR dizisini de ekle
+  if (!filtreHaberId && typeof FOTOGRAFLAR !== 'undefined' && Array.isArray(FOTOGRAFLAR)) {
+    FOTOGRAFLAR.forEach(function (f) {
+      if (f.gorsel) tumFotograflar.push(f);
+    });
+  }
+
+  if (!tumFotograflar.length) return;
 
   function el(tag, cls, text) {
     var node = document.createElement(tag);
@@ -15,20 +51,25 @@ document.addEventListener('DOMContentLoaded', function () {
 
   host.innerHTML = '';
 
+  // Eğer belirli bir haberin galerisinden gelindiyse üstte "Tüm Fotoğrafları Göster" çubuğu göster
+  if (filtreHaberId && tumFotograflar[0]) {
+    var bar = el('div', 'photo-filter-bar');
+    bar.style.gridColumn = '1 / -1';
+    bar.style.marginBottom = '16px';
+    bar.innerHTML = '<strong>"' + tumFotograflar[0].haberBaslik + '"</strong> haberine ait fotoğraflar &nbsp;·&nbsp; <a href="fotograf.html">Tüm arşivi göster</a>';
+    host.appendChild(bar);
+  }
+
   // Büyütme penceresi (Lightbox)
   var box = el('div', 'lightbox');
   box.setAttribute('role', 'dialog');
   box.setAttribute('aria-modal', 'true');
-  box.setAttribute('aria-label', 'Fotoğraf');
   var boxImg = el('div', 'lightbox__img');
   var boxCap = el('p', 'lightbox__cap');
   var btnClose = el('button', 'lightbox__btn lightbox__btn--close', '✕');
   var btnPrev = el('button', 'lightbox__btn lightbox__btn--prev', '←');
   var btnNext = el('button', 'lightbox__btn lightbox__btn--next', '→');
   btnClose.type = btnPrev.type = btnNext.type = 'button';
-  btnClose.setAttribute('aria-label', 'Kapat');
-  btnPrev.setAttribute('aria-label', 'Önceki fotoğraf');
-  btnNext.setAttribute('aria-label', 'Sonraki fotoğraf');
   [boxImg, boxCap, btnClose, btnPrev, btnNext].forEach(function (n) { box.appendChild(n); });
   document.body.appendChild(box);
 
@@ -36,9 +77,8 @@ document.addEventListener('DOMContentLoaded', function () {
   var opener = null;
 
   function render(i) {
-    var f = FOTOGRAFLAR[i];
+    var f = tumFotograflar[i];
     current = i;
-    boxImg.style.backgroundImage = '';
     setBg(boxImg, f.gorsel);
     boxCap.textContent = f.baslik + ' · ' + f.yazar + ' · ' + f.tarih;
   }
@@ -56,7 +96,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   function step(d) {
-    render((current + d + FOTOGRAFLAR.length) % FOTOGRAFLAR.length);
+    render((current + d + tumFotograflar.length) % tumFotograflar.length);
   }
 
   btnClose.addEventListener('click', close);
@@ -71,12 +111,11 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   // Fotoğraf ızgarası
-  FOTOGRAFLAR.forEach(function (f, i) {
+  tumFotograflar.forEach(function (f, i) {
     var fig = el('figure', 'photo');
 
     var btn = el('button', 'photo__btn');
     btn.type = 'button';
-    btn.setAttribute('aria-label', f.baslik + ' fotoğrafını büyüt');
     var img = el('div', 'photo__img');
     img.style.aspectRatio = f.oran || '4 / 3';
     setBg(img, f.gorsel);
@@ -88,8 +127,16 @@ document.addEventListener('DOMContentLoaded', function () {
     cap.appendChild(el('b', '', f.baslik));
     cap.appendChild(document.createElement('br'));
     cap.appendChild(document.createTextNode(f.yazar + ' · ' + f.tarih));
-    fig.appendChild(cap);
 
+    // Fotoğrafın ait olduğu habere gitme linki
+    if (f.haberId) {
+      cap.appendChild(document.createElement('br'));
+      var haberLink = el('a', 'photo__story-link', 'Habere git →');
+      haberLink.href = 'haber.html?id=' + f.haberId;
+      cap.appendChild(haberLink);
+    }
+
+    fig.appendChild(cap);
     host.appendChild(fig);
   });
 });

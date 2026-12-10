@@ -194,7 +194,7 @@ a:hover { text-decoration: underline; }
   transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1), height 0.4s ease, box-shadow 0.4s ease;
 }
 
-/* 2. ZURNAYI ZORTLATAN KISIM: Manşette olan aktif haberin resmi */
+
 .item.is-active .item__photo {
   transform: scale(1.08); /* Resmi %8 oranında pürüzsüzce büyütür */
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18); /* Hafif gölgeyle öne fırlar */
@@ -266,59 +266,96 @@ a:hover { text-decoration: underline; }
 
 .meta--small { font-size: 12px; }
 
-/* ===== DEVASA YAZI ===== */
+
+/* ===== DEVASA ALT YAZI (EKRANI KAPLAYAN BOYUT + BİTİŞİK BLOK BARLAR) ===== */
+/* ===== DEVASA ALT YAZI (18.6vw + SIFIR TAŞMALI KENAR BARLARI) ===== */
 .wordmark {
-  margin-top: auto;
-  padding-top: 24px;
-  height: calc(14vw + 24px);
-  overflow: hidden;
-  white-space: nowrap;
-  text-align: center;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+  max-width: 100%;
+  padding: 48px 0 0;
+  margin: 0;
+  box-sizing: border-box;
+  overflow: hidden;             /* Yatay scrollbar oluşmasını kesin olarak engeller */
+}
+
+.wordmark::before,
+.wordmark::after {
+  content: "";
+  flex: 1 1 0%;                 /* Kalan boşluk ne kadarsa (ister 5px ister 50px) tam doldurur */
+  min-width: 0;                 /* 18.6vw yazıyı sıkıştırmaz, taşmaya yol açmaz */
+  background-color: var(--ink, #111111);
+  margin: 0;
+  padding: 0;
 }
 
 .wordmark a {
-  display: block;
-  font-family: var(--font-logo);
-  font-size: 17vw;
-  line-height: 0.78;
-  letter-spacing: -0.04em;
-  text-transform: uppercase;
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.wordmark span { color: var(--accent); }
-
-/* ===== FOOTER ===== */
-.footer {
-  flex: 0 0 116px;
-  background: var(--ink);
-  color: #fff;
-  padding: 0 40px;
   display: flex;
   align-items: center;
+  justify-content: center;
+  font-family: var(--font-logo) !important;
+  font-size: 18.5vw !important;
+  line-height: 0.66 !important;
+  letter-spacing: -0.15em !important;
+  text-transform: uppercase !important;
+  color: var(--ink, #111111);
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin: 0 -10px;               /* Harf kenarındaki mikro boşluğu sıfırlayıp barlara yapıştırır */
+  padding: 0;
+}
+
+/* ===== SİYAH FOOTER ===== */
+.footer {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: var(--ink, #111111);
+  color: #ffffff;
+  padding: 32px 40px 40px;
+  display: flex;
+  align-items: flex-end;
   justify-content: space-between;
-  gap: 32px;
+  gap: 24px;
+  border-top: none;
 }
 
 .footer__info {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
 
 .footer__nav {
   display: flex;
-  align-items: center;
-  gap: 28px;
-  font-size: 14px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer__nav a {
+  color: #ffffff;
+  text-decoration: none;
   font-weight: 500;
-  color: #E6E8EE;
+  transition: opacity 0.2s ease;
+}
+
+.footer__nav a:hover {
+  opacity: 0.75;
+  text-decoration: underline;
 }
 
 .footer__copy {
-  font-size: 12px;
-  color: #9AA0B0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer img {
+  width: 211px;
+  height: auto;
+  flex-shrink: 0;
 }
 
 .barcode {
@@ -815,17 +852,125 @@ a:hover { text-decoration: underline; }
 
 /* ===== TELEFON / DAR EKRAN ===== */
 @media (max-width: 900px) { @media (max-width: 900px) {
-  /* ... mevcut diğer mobil kodların ... */
+ /* ===== MOBİL ÜST MENÜ (STABİL VE TAŞMASIZ) ===== */
+  .topbar {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 14px 16px !important;
+    gap: 12px !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
 
+  .logo-link {
+    display: flex !important;
+    justify-content: center !important;
+    margin: 0 !important;
+  }
+
+  .logo-link img {
+    width: 130px !important; /* Küçük ekranlarda logo taşmasın */
+    height: auto !important;
+  }
+
+  .nav {
+    display: flex !important;
+    flex-wrap: wrap !important;        /* Sığmayan link alt satıra düzgün geçsin, yarım kesilmesin */
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    gap: 6px 8px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .nav a {
+    font-size: 13px !important;
+    padding: 5px 10px !important;
+    white-space: nowrap !important;    /* "Video Haber" ikiye bölünmesin */
+    flex-shrink: 0 !important;
+  }
+
+  .search {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+  }
+
+  .search input {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    font-size: 14px !important;
+  }
   .statement-wrapper {
-    margin: 20px 20px 24px; /* Telefonda 300px yerine 20px boşluk */
-    min-height: 160px;
+    display: flex !important;
+    margin: 12px 16px 16px !important;
+    min-height: 150px !important;
+    height: auto !important;
+    border-radius: 4px;
   }
 
   .statement {
-    padding: 16px;
-    font-size: 7.5vw !important; /* Telefona özel okunaklı boyut */
-    line-height: 1.2;
+    display: block !important;
+    padding: 16px !important;
+    font-size: 22px !important; /* vw yerine sabit ve net punto */
+    line-height: 1.25 !important;
+    opacity: 1 !important;
+  }
+  .wordmark {
+    display: flex !important;
+    align-items: stretch !important;
+    justify-content: center !important;
+    gap: 0 !important;
+    padding: 32px 0 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+
+  .wordmark::before,
+  .wordmark::after {
+    content: "" !important;
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    background-color: var(--ink, #111111) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .wordmark a {
+    font-family: var(--font-logo) !important;
+    font-size: 18.6vw !important;
+    line-height: 0.78 !important;
+    letter-spacing: -0.04em !important;
+    text-transform: uppercase !important;
+    margin: 0 -3px !important;
+    padding: 0 !important;
+    width: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    position: static !important;
+    outline: none !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+}
+  @media (max-width: 400px) {
+  .nav {
+    gap: 4px 6px !important;
+  }
+
+  .nav a {
+    font-size: 12px !important;
+    padding: 4px 8px !important;
   }
 }
   /* ... mevcut diğer mobil kodların ... */
@@ -929,4 +1074,65 @@ a:hover { text-decoration: underline; }
   transform: scale(1.05);
   opacity: 0.9;
 }
+}
+/* ===== HABER DETAY SAĞ SÜTUN FOTO GALERİ ===== */
+.story-gallery__stage {
+  width: 100%;
+  height: 210px;
+  background-size: cover;
+  background-position: center;
+  background-color: #e5e5e5;
+  border: 1px solid var(--ink);
+  transition: background-image 0.25s ease;
+}
+
+.story-gallery__caption {
+  font-size: 12px;
+  color: var(--ink);
+  opacity: 0.8;
+  margin: 8px 0 10px;
+  line-height: 1.4;
+}
+
+.story-gallery__thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.story-gallery__thumb {
+  width: 52px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--line);
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  opacity: 0.65;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.story-gallery__thumb:hover,
+.story-gallery__thumb.is-active {
+  opacity: 1;
+  border: 2px solid var(--ink);
+}
+
+.story-gallery__all-link {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.photo__story-link {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: underline;
 }
