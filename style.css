@@ -443,13 +443,14 @@ a:hover { text-decoration: underline; }
 .story__layout {
   margin-top: 48px;
   display: flex;
-  align-items: flex-start;
+  align-items: start;
   justify-content: center; /* İki sütunu sayfanın tam ortasına kilitler */
   gap: 56px;                /* Haber ile Diğer Haberler arasındaki şık boşluk */
   max-width: 1160px;        /* 760px metin + 340px yan sütun + boşluk toplamı */
   margin-left: auto;        /* Bloğu yatayda ortalar */
   margin-right: auto;       /* Bloğu yatayda ortalar */
   width: 100%;
+  
 }
 
 .story__body {
@@ -1135,4 +1136,627 @@ a:hover { text-decoration: underline; }
   font-size: 12px;
   font-weight: 600;
   text-decoration: underline;
+}
+/* Galeri sahnesi tıklanabilir ve sağ üstte büyütme rozeti */
+.story-gallery__stage {
+  position: relative;
+  cursor: zoom-in;
+}
+
+.story-gallery__zoom-badge {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  background-color: rgba(17, 17, 17, 0.85);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  letter-spacing: 0.03em;
+  pointer-events: none;
+}
+/* ===== FOTOĞRAF ARŞİVİ VE LIGHTBOX ===== */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px 24px;
+  padding: 24px 0 64px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.photo {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.photo__btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 1px solid var(--ink, #111111);
+  background: #e5e5e5;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.photo__img {
+  display: block;
+  width: 100%;
+  min-height: 220px; /* aspect-ratio desteklemeyen veya bozulan durumlar için garanti yükseklik */
+  aspect-ratio: 4 / 3;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.3s ease;
+}
+
+.photo__btn:hover .photo__img {
+  transform: scale(1.03);
+}
+
+.photo figcaption {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink, #111111);
+}
+
+.photo figcaption b {
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 2px;
+}
+
+.photo__story-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--ink, #111111);
+  text-decoration: underline;
+}
+
+/* TAM EKRAN POP-UP (LIGHTBOX) */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: rgba(17, 17, 17, 0.94);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 64px;
+  box-sizing: border-box;
+}
+
+.lightbox.is-open {
+  display: flex;
+}
+
+.lightbox__img {
+  width: 100%;
+  max-width: 1100px;
+  height: 75vh;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.lightbox__cap {
+  color: #ffffff;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 16px;
+  max-width: 800px;
+  line-height: 1.5;
+}
+
+.lightbox__btn {
+  position: fixed;
+  background: #ffffff;
+  color: #111111;
+  border: 2px solid #111111;
+  font-size: 18px;
+  font-weight: 700;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox__btn:hover {
+  background: #111111;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.lightbox__btn--close {
+  top: 24px;
+  right: 24px;
+}
+
+.lightbox__btn--prev {
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox__btn--next {
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 900px) {
+  .photo-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  .lightbox {
+    padding: 20px 16px !important;
+  }
+
+  .lightbox__img {
+    height: 60vh !important;
+  }
+
+  .lightbox__btn--prev,
+  .lightbox__btn--next {
+    top: auto !important;
+    bottom: 20px !important;
+    transform: none !important;
+  }
+}
+/* ===== FOOTER ALTI BOŞLUĞU SIFIRLAMA ===== */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.page > main {
+  flex: 1 0 auto;
+}
+
+.footer {
+  margin-bottom: 0 !important;
+}
+
+/* ===== FOTOĞRAF SAYFASI ANA BLOK VE IZGARASI ===== */
+.photo-page-main {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px 40px 64px;
+  box-sizing: border-box;
+}
+
+.section-head {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line, #d4d4d4);
+}
+
+.section-title {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
+
+.section-sub {
+  margin: 0;
+  font-size: 15px;
+  opacity: 0.75;
+}
+
+.photo-filter-bar {
+  grid-column: 1 / -1;
+  padding: 12px 16px;
+  border: 1px solid var(--ink, #111111);
+  background: #f5f5f5;
+  font-size: 14px;
+}
+
+.photo-filter-bar a {
+  font-weight: 700;
+  text-decoration: underline;
+  color: var(--ink, #111111);
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.photo {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.photo__btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 1px solid var(--ink, #111111);
+  background: #e5e5e5;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.photo__img {
+  display: block;
+  width: 100%;
+  min-height: 220px;
+  aspect-ratio: 4 / 3;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.3s ease;
+}
+
+.photo__btn:hover .photo__img {
+  transform: scale(1.03);
+}
+
+.photo figcaption {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink, #111111);
+}
+
+.photo figcaption b {
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 2px;
+}
+
+.photo__story-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--ink, #111111);
+  text-decoration: underline;
+}
+
+/* POP-UP LIGHTBOX */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: rgba(17, 17, 17, 0.94);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 64px;
+  box-sizing: border-box;
+}
+
+.lightbox.is-open {
+  display: flex;
+}
+
+.lightbox__img {
+  width: 100%;
+  max-width: 1100px;
+  height: 75vh;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.lightbox__cap {
+  color: #ffffff;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 16px;
+  max-width: 800px;
+  line-height: 1.5;
+}
+
+.lightbox__btn {
+  position: fixed;
+  background: #ffffff;
+  color: #111111;
+  border: 2px solid #111111;
+  font-size: 18px;
+  font-weight: 700;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox__btn:hover {
+  background: #111111;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.lightbox__btn--close {
+  top: 24px;
+  right: 24px;
+}
+
+.lightbox__btn--prev {
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox__btn--next {
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 900px) {
+  .photo-page-main {
+    padding: 20px 16px 40px !important;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+
+  .lightbox {
+    padding: 20px 16px !important;
+  }
+
+  .lightbox__img {
+    height: 60vh !important;
+  }
+
+  .lightbox__btn--prev,
+  .lightbox__btn--next {
+    top: auto !important;
+    bottom: 20px !important;
+    transform: none !important;
+  }
+}
+/* ===== HAKKIMIZDA / EKİP GRİDİ (1PX BOŞLUK & SERT KIRMIZI GRADIENT) ===== */
+.about-main {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 24px 40px 72px;
+  box-sizing: border-box;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  align-items: start;
+  margin-top: 28px;
+}
+
+.team-card {
+  border: none;
+  background: linear-gradient(
+    to top,
+    rgba(215, 38, 30, 0.48) 0%,
+    rgba(215, 38, 30, 0.16) 52%,
+    rgba(215, 38, 30, 0.02) 100%
+  );
+  transition: background 0.25s ease;
+}
+
+.team-card:hover,
+.team-card.is-open {
+  background: linear-gradient(
+    to top,
+    rgba(215, 38, 30, 0.65) 0%,
+    rgba(215, 38, 30, 0.24) 60%,
+    rgba(215, 38, 30, 0.04) 100%
+  );
+}
+
+.team-card__head {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 96px 1fr 32px;
+  align-items: center;
+  gap: 18px;
+  padding: 16px;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.team-card__head:hover {
+  background: transparent;
+}
+
+.team-card__photo {
+  width: 96px;
+  height: 96px;
+  border: none;
+  background-color: #111111;
+  color: #ffffff;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  filter: grayscale(100%);
+  transition: filter 0.25s ease;
+}
+
+.team-card:hover .team-card__photo,
+.team-card.is-open .team-card__photo {
+  filter: grayscale(0%);
+}
+
+.team-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.team-card__role {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent, #260f0e);
+}
+
+.team-card__name {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.team-card__toggle {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  user-select: none;
+  color: var(--accent, #7a0b06);
+}
+
+/* Aşağıya doğru yumuşak genişleyen CV çekmecesi */
+.team-card__body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+
+.team-card.is-open .team-card__body {
+  grid-template-rows: 1fr;
+}
+
+.team-card__cv {
+  overflow: hidden;
+  padding: 0 18px;
+  border: none;
+  transition: padding 0.3s ease;
+}
+
+.team-card.is-open .team-card__cv {
+  padding: 8px 18px 20px;
+}
+
+.team-card__cv p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.team-card__contact {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink, #111111);
+  text-decoration: underline;
+}
+
+@media (max-width: 820px) {
+  .about-main {
+    padding: 20px 16px 48px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 1px;
+  }
+
+  .team-card__head {
+    grid-template-columns: 76px 1fr 28px;
+    gap: 14px;
+    padding: 14px;
+  }
+
+  .team-card__photo {
+    width: 76px;
+
+@media (max-width: 820px) {
+  .about-main {
+    padding: 20px 16px 48px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .team-card__head {
+    grid-template-columns: 76px 1fr 28px;
+    gap: 14px;
+    padding: 12px;
+  }
+
+  .team-card__photo {
+    width: 76px;
+    height: 76px;
+    font-size: 18px;
+  }
+
+  .team-card__name {
+    font-size: 18px;
+  }
+}
+/* ===== FOTOĞRAF SAYFASI SOLA KAYMA VE ÇAKIŞMA DÜZELTMESİ ===== */
+.photo-page-main .section-head {
+  margin: 0 0 24px 0 !important;
+}
+
+.photo-page-main .photo-grid {
+  margin: 0 !important;
+  padding: 24px 0 0 0 !important;
+  column-count: unset !important;
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 32px 24px !important;
+}
+
+@media (max-width: 900px) {
+  .photo-page-main .photo-grid {
+    grid-template-columns: 1fr !important;
+  }
 }

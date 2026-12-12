@@ -5,27 +5,7 @@
 // gorsel: fotoğraf dosyasının adı (ör. "foto1.jpg"). Boşsa gri yer tutucu görünür.
 
 var HABERLER = [
-  {
-    id: "manset",
-    kategori: "[KATEGORİ]",
-    baslik: "[Manşet başlığı buraya gelecek, iki üç satıra yayılan güçlü bir cümle]",
-    ozet: "[Haberin kısa özeti buraya gelecek.]",
-    yazar: "[Yazar adı]",
-    tarih: "[Tarih]",
-    sure: "5 dk okuma",
-    gorsel: "",
-    gorselAciklama: "[Fotoğraf açıklaması ve kaynağı]",
-    galeri: [
-      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
-      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
-    ],
-    metin: [
-      "[Haber metninin ilk paragrafı buraya gelecek.]",
-      "## [Alt başlık]",
-      "[Haber metninin ikinci paragrafı buraya gelecek.]",
-      "[Haber metninin üçüncü paragrafı buraya gelecek.]"
-    ]
-  },
+
   {
     id: "haber-1",
     kategori: "YAŞAM",

@@ -47,12 +47,24 @@ document.addEventListener('DOMContentLoaded', function () {
     return;
   }
 
-  // 1. Öncelikli haberleri en başa alarak listeyi sırala
-  var listeHaberleri = HABERLER
-    .filter(function (h) { return h.id !== 'manset'; })
-    .sort(function (a, b) {
-      return (b.oncelikli ? 1 : 0) - (a.oncelikli ? 1 : 0);
-    });
+  // Karıştırma (Fisher-Yates Shuffle) fonksiyonu
+  function karistir(dizi) {
+    var kopya = dizi.slice();
+    for (var i = kopya.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var gecici = kopya[i];
+      kopya[i] = kopya[j];
+      kopya[j] = gecici;
+    }
+    return kopya;
+  }
+
+  // 1. Öncelikli haberleri en başa al, diğerlerini her yenilemede rastgele karıştır
+  var gecerliHaberler = HABERLER.filter(function (h) { return h.id !== 'manset'; });
+  var oncelikliHaberler = gecerliHaberler.filter(function (h) { return h.oncelikli === true; });
+  var digerHaberler = karistir(gecerliHaberler.filter(function (h) { return !h.oncelikli; }));
+
+  var listeHaberleri = oncelikliHaberler.concat(digerHaberler);
 
   var kartlar = Array.prototype.slice.call(document.querySelectorAll('.more .item'));
 
@@ -140,7 +152,8 @@ document.addEventListener('DOMContentLoaded', function () {
       item.classList.toggle('is-active', item === story.item);
     });
 
-    if (more && !paused) {
+    // Sadece masaüstünde (900px üzeri) ve kullanıcı kaydırmıyorken kart şeridini otomatik kaydır
+    if (more && !paused && window.innerWidth > 900) {
       var left = story.item.offsetLeft - more.offsetLeft;
       more.scrollTo({ left: left, behavior: 'smooth' });
     }
@@ -178,6 +191,21 @@ document.addEventListener('DOMContentLoaded', function () {
       paused = false;
     });
   });
+
+  // --- MOBİLDE PARMAKLA KAYDIRIRKEN MÜDAHALEYİ ENGELLE ---
+  if (more) {
+    var touchTimer = null;
+    more.addEventListener('touchstart', function () {
+      paused = true;
+      if (touchTimer) clearTimeout(touchTimer);
+    }, { passive: true });
+
+    more.addEventListener('touchend', function () {
+      touchTimer = setTimeout(function () {
+        paused = false;
+      }, 4000);
+    }, { passive: true });
+  }
 
   // İlk açılış (Öncelikli ilk haberle başlar)
   show(havuzIndexleri[0], true);
