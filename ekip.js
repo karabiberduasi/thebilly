@@ -19,7 +19,7 @@ var EKIP = [
     id: "uye-3",
     isim: "Atahan Cavcar",
     titre: "Gazeteci/Sosyal Medya",
-    foto: "images/ekip/atahan.png",
+    foto: "ekip/atahan.png",
     cv: "herhangi bir adam",
     iletisim: ""
   },
@@ -27,7 +27,7 @@ var EKIP = [
     id: "uye-4",
     isim: "Yağmur Özmen",
     titre: "Gazeteci/Editör",
-    foto: "images/ekip/yağmur.png",
+    foto: "ekip/yağmur.png",
     cv: "Anadolu Üniversitesi Gazetecilik Bölümü öğrencisi; bitirme projesinde editörlük görevini yürütmekte ve özel haberler hazırlamaktadır. The Billy üretim ekibinin bir parçasıdır.",
     iletisim: ""
   },
@@ -35,7 +35,7 @@ var EKIP = [
     id: "uye-5",
     isim: "Gaziza Burkanova",
     titre: "Gazeteci/Muhabir",
-    foto: "images/ekip/uye5.jpg",
+    foto: "ekip/gaziza.png",
     cv: "Gazetecilik Öğrencisi Eğitim: Anadolu Üniversitesi, Gazetecilik Bölümü – 4. Sınıf Uyruğu: Kazakistan * Video montajı ve kurgu * Haber yazımı ve röportaj * Dijital medya içerik üretimi",
     iletisim: ""
   },
@@ -43,7 +43,7 @@ var EKIP = [
     id: "uye-6",
     isim: "Pınar Karakaya",
     titre: "Gazeteci/Muhabir",
-    foto: "images/ekip/pınar.png",
+    foto: "ekip/pınar.png",
     cv: "Yerel gündem, çevre ve gençlik odaklı saha haberleri hazırlıyor.",
     iletisim: ""
   },
@@ -51,7 +51,7 @@ var EKIP = [
     id: "uye-7",
     isim: "Ad Soyad 7",
     titre: "Muhabir",
-    foto: "images/ekip/uye7.jpg",
+    foto: "ekip/uye7.jpg",
     cv: "Teknoloji, dijital kültür ve medya eleştirisi üzerine yazıyor.",
     iletisim: ""
   },
