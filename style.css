@@ -1546,7 +1546,7 @@ body {
     transform: none !important;
   }
 }
-/* ===== HAKKIMIZDA / EKİP GRİDİ (1PX BOŞLUK & SERT KIRMIZI GRADIENT) ===== */
+/* ===== HAKKIMIZDA / EKİP GRİDİ (1084. SATIRDAN İTİBAREN DOSYA SONUNA KADAR) ===== */
 .about-main {
   width: 100%;
   max-width: 1320px;
@@ -1564,33 +1564,95 @@ body {
 }
 
 .team-card {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  align-items: start; /* Fotoğrafı üst hizaya kilitler, CV uzadıkça esnemez */
+  min-height: 150px;
   border: none;
+  transition: background 0.25s ease;
+}
+
+/* SOL SÜTUN KARTLARI: Soldan sağa sert kırmızı gradient */
+.team-card:nth-child(odd) {
   background: linear-gradient(
-    to top,
+    to right,
     rgba(215, 38, 30, 0.48) 0%,
     rgba(215, 38, 30, 0.16) 52%,
     rgba(215, 38, 30, 0.02) 100%
   );
-  transition: background 0.25s ease;
 }
 
-.team-card:hover,
-.team-card.is-open {
+.team-card:nth-child(odd):hover,
+.team-card:nth-child(odd).is-open {
   background: linear-gradient(
-    to top,
+    to right,
     rgba(215, 38, 30, 0.65) 0%,
     rgba(215, 38, 30, 0.24) 60%,
     rgba(215, 38, 30, 0.04) 100%
   );
 }
 
+/* SAĞ SÜTUN KARTLARI: Sağdan sola sert kırmızı gradient */
+.team-card:nth-child(even) {
+  background: linear-gradient(
+    to left,
+    rgba(215, 38, 30, 0.48) 0%,
+    rgba(215, 38, 30, 0.16) 52%,
+    rgba(215, 38, 30, 0.02) 100%
+  );
+}
+
+.team-card:nth-child(even):hover,
+.team-card:nth-child(even).is-open {
+  background: linear-gradient(
+    to left,
+    rgba(215, 38, 30, 0.65) 0%,
+    rgba(215, 38, 30, 0.24) 60%,
+    rgba(215, 38, 30, 0.04) 100%
+  );
+}
+
+/* SOLDAKİ SABİT BOYUTLU FOTOĞRAF ALANI (CV UZASA DA ESNEMEZ, BÜYÜME YOK) */
+.team-card__photo {
+  width: 160px;
+  height: 150px;
+  border: none;
+  background-color: #111111;
+  color: #ffffff;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 28px;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  filter: grayscale(100%);
+  transition: filter 0.25s ease;
+}
+
+.team-card:hover .team-card__photo,
+.team-card.is-open .team-card__photo {
+  filter: grayscale(0%);
+}
+
+/* SAĞ SÜTUN: İSİM + ALTINDA AÇILAN CV */
+.team-card__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
 .team-card__head {
   width: 100%;
   display: grid;
-  grid-template-columns: 96px 1fr 32px;
+  grid-template-columns: 1fr 28px;
   align-items: center;
-  gap: 18px;
-  padding: 16px;
+  gap: 12px;
+  padding: 20px 18px;
   margin: 0;
   border: 0;
   background: transparent;
@@ -1602,29 +1664,6 @@ body {
 
 .team-card__head:hover {
   background: transparent;
-}
-
-.team-card__photo {
-  width: 96px;
-  height: 96px;
-  border: none;
-  background-color: #111111;
-  color: #ffffff;
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 800;
-  font-size: 22px;
-  letter-spacing: 0.04em;
-  filter: grayscale(100%);
-  transition: filter 0.25s ease;
-}
-
-.team-card:hover .team-card__photo,
-.team-card.is-open .team-card__photo {
-  filter: grayscale(0%);
 }
 
 .team-card__meta {
@@ -1639,12 +1678,13 @@ body {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--accent, #ffffff);
+  color: var(--ink, #111111);
+  opacity: 0.78;
 }
 
 .team-card__name {
   margin: 0;
-  font-size: 21px;
+  font-size: 22px;
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.01em;
@@ -1656,10 +1696,10 @@ body {
   line-height: 1;
   text-align: center;
   user-select: none;
-  color: var(--accent, #260302);
+  color: var(--ink, #111111);
 }
 
-/* Aşağıya doğru yumuşak genişleyen CV çekmecesi */
+/* İSMİN HEMEN ALTINDA AÇILAN CV ALANI */
 .team-card__body {
   display: grid;
   grid-template-rows: 0fr;
@@ -1678,7 +1718,7 @@ body {
 }
 
 .team-card.is-open .team-card__cv {
-  padding: 8px 18px 20px;
+  padding: 0 18px 20px;
 }
 
 .team-card__cv p {
@@ -1706,41 +1746,54 @@ body {
     gap: 1px;
   }
 
+  .team-card {
+    grid-template-columns: 120px 1fr;
+    align-items: start;
+    min-height: 125px;
+  }
+
+  .team-card__photo {
+    width: 120px;
+    height: 125px;
+    font-size: 22px;
+  }
+
+  .team-card:nth-child(odd),
+  .team-card:nth-child(even) {
+    background: linear-gradient(
+      to right,
+      rgba(215, 38, 30, 0.48) 0%,
+      rgba(215, 38, 30, 0.16) 52%,
+      rgba(215, 38, 30, 0.02) 100%
+    );
+  }
+
+  .team-card:nth-child(odd):hover,
+  .team-card:nth-child(odd).is-open,
+  .team-card:nth-child(even):hover,
+  .team-card:nth-child(even).is-open {
+    background: linear-gradient(
+      to right,
+      rgba(215, 38, 30, 0.65) 0%,
+      rgba(215, 38, 30, 0.24) 60%,
+      rgba(215, 38, 30, 0.04) 100%
+    );
+  }
+
   .team-card__head {
-    grid-template-columns: 76px 1fr 28px;
-    gap: 14px;
     padding: 14px;
-  }
-
-  .team-card__photo {
-    width: 76px;
-
-@media (max-width: 820px) {
-  .about-main {
-    padding: 20px 16px 48px;
-  }
-
-  .team-grid {
-    grid-template-columns: 1fr;
-    gap: 14px;
-  }
-
-  .team-card__head {
-    grid-template-columns: 76px 1fr 28px;
-    gap: 14px;
-    padding: 12px;
-  }
-
-  .team-card__photo {
-    width: 76px;
-    height: 76px;
-    font-size: 18px;
   }
 
   .team-card__name {
     font-size: 18px;
   }
+
+  .team-card.is-open .team-card__cv {
+    padding: 0 14px 16px;
+  }
 }
+}
+
 /* ===== FOTOĞRAF SAYFASI SOLA KAYMA VE ÇAKIŞMA DÜZELTMESİ ===== */
 .photo-page-main .section-head {
   margin: 0 0 24px 0 !important;

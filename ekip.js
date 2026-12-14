@@ -1,19 +1,18 @@
 var EKIP = [
   {
     id: "uye-1",
-    isim: "Buğra Can Yıldırım",
+    isim: "Prof. Dr. Deniz Kılıç",
+    titre: "Profesör/Editör",
+    foto: "ekip/deniz.png",
+    cv: "",
+    iletisim: ""
+  },
+  {
+   isim: "Buğra Can Yıldırım",
     titre: "Gazeteci/Web & Ön Yüz Geliştirici",
     foto: "ekip/buğra.png",
     cv: "pirana gibi bi adam",
     iletisim: "https://www.instagram.com/bugra8u/"
-  },
-  {
-    id: "uye-2",
-    isim: "Demet Çayır",
-    titre: "Gazeteci/Muhabir",
-    foto: "ekip/demet.png",
-    cv: "Gazetecilik, televizyon, dijital medya, görsel içerik üretimi ve kurumsal iletişim alanlarında kariyerimi geliştirmek; sahip olduğum saha haberciliği, fotoğraf, video, kurgu ve içerik üretimi deneyimlerini kurumsal iletişim süreçleriyle birleştirerek profesyonel medya ve iletişim çalışmalarında aktif rol almak.",
-    iletisim: ""
   },
   {
     id: "uye-3",
@@ -49,10 +48,10 @@ var EKIP = [
   },
   {
     id: "uye-7",
-    isim: "Ad Soyad 7",
-    titre: "Muhabir",
-    foto: "ekip/uye7.jpg",
-    cv: "Teknoloji, dijital kültür ve medya eleştirisi üzerine yazıyor.",
+     isim: "Demet Çayır",
+    titre: "Gazeteci/Muhabir",
+    foto: "ekip/demet.png",
+    cv: "Anadolu Üniversitesi Gazetecilik Bölümü öğrencisiyim; bitirme projemde muhabirlik ve haber üretimini üstlenirken The Billy üretim ekibinde de aktif rol alıyorum. Saha haberciliği, fotoğraf, video ve kurgu pratiklerimi kurumsal iletişim süreçleriyle harmanlayarak; televizyon, dijital medya ve görsel içerik üretimi odaklı profesyonel projelerde değer üretmeyi amaçlıyorum.",
     iletisim: ""
   },
   {
