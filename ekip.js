@@ -9,10 +9,10 @@ var EKIP = [
   },
   {
     id: "uye-2",
-    isim: "Ad Soyad 2",
-    titre: "Haber Editörü",
-    foto: "images/ekip/uye2.jpg",
-    cv: "Kültür-sanat, kent haberciliği ve dosya araştırmaları alanında içerikler üretiyor.",
+    isim: "Demet Çayır",
+    titre: "Gazeteci/Muhabir",
+    foto: "ekip/demet.png",
+    cv: "Gazetecilik, televizyon, dijital medya, görsel içerik üretimi ve kurumsal iletişim alanlarında kariyerimi geliştirmek; sahip olduğum saha haberciliği, fotoğraf, video, kurgu ve içerik üretimi deneyimlerini kurumsal iletişim süreçleriyle birleştirerek profesyonel medya ve iletişim çalışmalarında aktif rol almak.",
     iletisim: ""
   },
   {

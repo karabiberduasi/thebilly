@@ -17,8 +17,6 @@ var HABERLER = [
     gorsel: "images/demetçayir_LATE_74782_179331_IMG_4909.jpg",
     gorselAciklama: "Eskişehir'de 71 yıldır aralıksız berberlik yapan Zeki Tarhan",
     galeri: [
-      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
-      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
     ],
     metin: [
       "Eskişehir’de 71 yıldır aralıksız berberlik yapan Zeki Tarhan (83), hala dükkanını ilk günkü hevesiyle açtığını söyledi. Küçük dükkanından kazandığıyla 3 çocuğunu büyütüp okuttuğunu ifade eden Tarhan, “Müşterilerim uzun yıllardır benden başkasına tıraş olmaz. Ayağında kısa pantolonla gelip şu anda dede olmuş müşterilerim hala bana geliyor” dedi.",
@@ -40,8 +38,7 @@ var HABERLER = [
     gorsel: "images/fon vurgunu.jpeg",
     gorselAciklama: "",
     galeri: [
-      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
-      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    
     ],
     metin: [
       "Manisa Akhisar’daki süt fabrikası atıl bırakılırken şirket borsada katbekat şişirildi; o hisseler fonlara doldurulurken denetleyen ile denetlenen aynı masada oturuyordu. Türkiye’de ne zaman büyük bir finansal kriz patlasa kamuoyuna hemen 'denetimsizlik' veya 'mevzuat açığı' masalı anlatılır. Oysa son dönemde yatırım fonları üzerinden patlayan ve yüz milyarlarca lirayı yutan tablo, denetimsizliğin değil; bilakis her şeyin kayıt altında olduğu bir sistemde göz göre göre işletilen bir mekanizmanın hikâyesidir.",
@@ -75,8 +72,7 @@ var HABERLER = [
     gorsel: "images/aliyev.jpeg",
     gorselAciklama: "",
     galeri: [
-      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
-      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    
     ],
     metin: [
       "Uluslararası ilişkilerde \"ebedi dostluklar veya düşmanlıklar değil, kalıcı çıkarlar vardır\" kuralı, bugün Kafkasya hattında tüm çıplaklığıyla gözler önüne seriliyor. Uzun yıllar \"iki devlet, tek millet\" şiarıyla simgeleşen Türkiye-Azerbaycan ilişkileri, son dönemde geleneksel ezberlerin çok ötesinde, yeni ve sert bir jeopolitik sürece evriliyor. Bu dönüşümün merkezinde ise Bakü yönetiminin, özellikle ABD ve İsrail eksenine yönelik açık ve meydan okuyan hamleleri yer alıyor.",
@@ -101,8 +97,7 @@ var HABERLER = [
     gorsel: "images/butik.JPG",
     gorselAciklama: "",
     galeri: [
-      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
-      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+
     ],
     metin: [
       "Eskişehir Anadolu Üniversitesi’nde ihtiyaç sahibi öğrencilerin, kıyafet ihtiyaçlarını karşılayabilmeleri için rektörlük katkılarıyla, ‘Öğrenci Butiği, İş Gardırobu’ kuruldu. ‘Dolabınızda iyiliğe yer açın’ sloganıyla Anadolu Üniversitesi Öğrenci Merkezi’nde faaliyete başlayan Öğrenci Butiği’nde öğrenciler tarafından getirilen kullanılabilir durumdaki ikinci el giyim eşyaları ve aksesuarlar, ihtiyaç sahibi öğrencilerin hizmetine sunuluyor. Üniversite çalışanları da hiç kullanılmamış, yeni ürünlerle butiğe destek veriyor.",
@@ -128,8 +123,7 @@ var HABERLER = [
     gorsel: "images/Gemini_Generated_Image_2aq5942aq5942aq5.jpeg",
     gorselAciklama: "",
     galeri: [
-      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
-      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+   
     ],
     metin: [
       "Türkiye’de Ulusal Engelli Veri Sistemi’ne kayıtlı yaklaşık 2,5 milyon engelli birey bulunuyor. Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığının raporunda yer alan verilere göre sistemde kayıtlı kişi sayısı 2 milyon 511 bin 950 ancak bu sayı, kayıt sisteminde yer almayan tüm engelli bireyleri kapsamıyor olabilir.",
@@ -158,8 +152,7 @@ var HABERLER = [
     gorsel: "images/engelli 2.jpg",
     gorselAciklama: "",
     galeri: [
-      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
-      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+    
     ],
     metin: [
       "Engelli öğrencilerin üniversite eğitimine eşit koşullarda erişebilmesi, fiziksel erişilebilirliğin yanı sıra ders materyalleri, sınav düzenlemeleri ve akademik destek hizmetlerini de kapsıyor. Anadolu Üniversitesi’nde bu alanda sunulan destekler ve yürütülen çalışmalar, ilgili birimin yöneticisiyle yapılan görüşmede ele alınıyor.",
@@ -185,8 +178,7 @@ var HABERLER = [
     gorsel: "images/ajaja.png",
     gorselAciklama: "",
     galeri: [
-      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
-      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+ 
     ],
     metin: [
       "Spor dünyasının nabzını tutan medya sektörü, son yıllarda dijitalleşmenin etkisiyle büyük bir dönüşüm geçiriyor. Bu dönüşümün en güçlü temsilcilerinden biri olarak sahneye çıkan \"Altın Jenerasyon\", spor haberciliğine yepyeni bir soluk getirdi. Sporun sadece maç skorlarından ve sahada alınan sonuçlardan ibaret olmadığını savunan tutkulu bir grup sporsever, 2024 yılının Haziran ayında bu yenilikçi platformun temellerini attı. Geleneksel medyanın paslanmış kalıplarını yıkmayı ve herkesin diline pelesenk olmuş tekdüze \"kurumsallık\" yapısının dışına çıkmayı hedefleyen ekip, yeni nesil bir spor dili oluşturmak amacıyla yayın hayatına başladı. Cesurca atılan bu ilk adım, aradan geçen kısa süreye rağmen bugün milyonlarca sporsevere dokunan devasa ve interaktif bir topluluğun doğmasına zemin hazırladı.",
@@ -207,8 +199,7 @@ var HABERLER = [
     gorsel: "images/engelli hanım.jpeg",
     gorselAciklama: "",
     galeri: [
-      { gorsel: "images/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Prof. Dr. Yusuf Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
-      { gorsel: "images/EFF AÇILIŞ.png", aciklama: "23. Eskişehir Uluslararası Film Festivali açılış töreni", oran: "4 / 3" }
+   
     ],
     metin: [
       "ENGELLİ BİREYLERİN TOPLUMSAL YAŞAMA KATILIMINDA ERİŞİLEBİLİRLİK, İLETİŞİM VE EĞİTİM OLANAKLARI ÖNEMLİ BİR YER TUTUYOR. ANADOLU ÜNİVERSİTESİ ENGELLİLER ENSTİTÜSÜ’NDE GÖREV YAPAN MİNE YAVUZSOY, TOPLU TAŞIMADA YAŞADIĞI İLETİŞİM GÜÇLÜKLERİNİ ANLATARAK ENGELLİ İSTİHDAMININ ARTIRILMASI VE EĞİTİM OLANAKLARININ GELİŞTİRİLMESİ GEREKTİĞİNİ SÖYLEDİ",
@@ -537,15 +528,8 @@ var HABERLER = [
     gorsel: "images/pinarkarakaya_92598_210089_IMG_0001.jpeg",
     gorselAciklama: "",
     galeri: [
-     { gorsel: "", aciklama: "", oran: "4 / 3" },
-      { gorsel: "", aciklama: "", oran: "4 / 3" },
-      { gorsel: "", aciklama: "", oran: "4 / 3" },
-      { gorsel: "", aciklama: "", oran: "4 / 3" },
-      { gorsel: "", aciklama: "", oran: "4 / 3" },
-      { gorsel: "", aciklama: "", oran: "4 / 3" },
-      { gorsel: "", aciklama: "", oran: "4 / 3" },
-      { gorsel: "", aciklama: "", oran: "4 / 3" },
-      { gorsel: "", aciklama: "", oran: "4 / 3" }
+     { gorsel: "images/pinarkarakaya_92598_210089_IMG_0001.jpeg", aciklama: "", oran: "4 / 3" },
+  
     ],
     metin: [
       "Anadolu Üniversitesi İletişim Bilimleri Fakültesi Gazetecilik Bölümüne yeni öğrenci affı kapsamında 13 başvuru yapıldı. 2022 yılında çıkarılan önceki aftan yararlanarak üniversiteye dönen öğrencilerin yalnızca yüzde 15,8'i mezun olabildi. Yeni düzenleme, eğitim hayatını yarıda bırakan öğrencilere yeniden üniversiteye dönme fırsatı sunuyor.",
@@ -597,6 +581,112 @@ var HABERLER = [
       "Dövme, estetik bir tercih olmasının yanında cilt sağlığı açısından da dikkat gerektiren bir uygulama olarak öne çıkıyor. Uygulama öncesinde hijyen koşullarının sağlanması ve işlem sonrasında doğru bakımın yapılması, dövme sürecinin önemli aşamalarını oluşturuyor."
     ]
   },
+  
+  {
+    id: "haber-16",
+    kategori: "SAĞLIK",
+    baslik: "Gözlüksüz Bir Hayat Mümkün mü?",
+    ozet: "Gözlük ve lens kullanımından kurtulmak isteyenlerin ilgisi son yıllarda lazer göz ameliyatlarına yöneliyor. Kazakistan’ın Aktöbe şehrindeki Koz Alemi Göz Kliniği doktorlarından Azamat Turekeyev, Femto LASIK ve ReLEx SMILE yöntemlerini anlattı.",
+    yazar: "Aruzhan Makhmutova",
+    tarih: "14 Aralık 2026",
+    sure: "4 dk okuma",
+    gorsel: "images/Aruzhan Göz/foto (2).jpg",
+    gorselAciklama: "",
+    galeri: [{ gorsel: "", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Göz/foto (1).png", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Göz/foto (2).png", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Göz/foto (3).png", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Göz/foto (4).png", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Göz/foto (5).png", aciklama: "", oran: "4 / 3" },
+     ],
+    metin: [
+      "Günümüzde göz sağlığı insanların hayatında çok önemli bir yere sahip. Özellikle gözlük veya lens kullanan birçok insan, daha rahat bir hayat yaşamak için farklı tedavi yöntemlerini araştırıyor. Son yıllarda lazer göz ameliyatlarına olan ilgi de giderek artıyor. Bu yöntem sayesinde bazı görme problemleri düzeltilebiliyor ve insanlar gözlük kullanma ihtiyacından kurtulabiliyor. Kazakistan’ın Aktöbe şehrinde bulunan Koz Alemi (Göz Dünyası) Göz Kliniği’nde de modern lazer tedavi yöntemleri uygulanıyor.",
+      "Klinikte göz numarasını düzeltmek isteyen hastalar için iki farklı yöntem kullanılıyor: Femto LASIK ve ReLEx SMILE. Bu yöntemler özellikle miyop, hipermetrop ve astigmat gibi görme problemlerinin tedavisinde kullanılıyor. Ancak her iki yöntem de her hasta için uygun olmayabilir. Bu nedenle ameliyattan önce detaylı göz muayenesi yapılması gerekiyor.",
+      "Koz Alemi Göz Kliniği’nde görev yapan göz doktoru Azamat Turekeyev, 10 yıllık mesleki deneyime sahip. Doktor, miyop, hipermetrop, astigmat, keratokonus ve retina hastalıklarıyla ilgileniyor. Ayrıca lazer göz cerrahisi ve farklı göz tedavileri alanında da çalışıyor.",
+      "Lazer göz ameliyatı hakkında daha fazla bilgi almak ve insanların merak ettiği sorulara cevap bulmak için Doktor Azamat Turekeyev ile konuştuk.",
+      "## 1. Lazer göz ameliyatı yaptırmak isteyen hastaların en büyük korkuları nelerdir?",
+      "Hastalar genellikle ameliyat sırasında ağrı hissetmekten veya ameliyattan sonra görme problemleri yaşamaktan korkuyor. Bazı insanlar ameliyatın başarısız olmasından endişe ediyor. Bu nedenle hastalarımıza ameliyat öncesinde bütün süreç hakkında bilgi veriyoruz.",
+      "## 2. Lazer ameliyatından sonra görme tekrar bozulabilir mi?",
+      "Evet, bazı durumlarda ameliyattan sonra göz numarasında küçük değişiklikler olabilir. Bunun farklı nedenleri vardır. Bu nedenle ameliyattan sonra düzenli doktor kontrolü önemlidir.",
+      "## 3. Lazer göz ameliyatı için en uygun yaş kaçtır?",
+      "Genellikle 18 yaşından sonra lazer ameliyatı düşünülebilir. Ancak sadece yaş yeterli değildir. Göz numarasının bir süre sabit olması ve göz sağlığının uygun olması gerekir. Her hastanın durumu ayrı değerlendirilmelidir.",
+      "## 4. Lazer ameliyatı körlüğe neden olabilir mi?",
+      "Her ameliyatın bazı riskleri vardır. Lazer göz ameliyatlarında ciddi komplikasyonlar nadir görülür. Ancak ameliyat öncesinde detaylı muayene yapılması çok önemlidir. Hastanın göz yapısı dikkatli şekilde incelenmelidir.",
+      "## 5. Femto LASIK ve ReLEx SMILE yöntemleri arasındaki fark nedir? Hangi yöntem daha iyidir?",
+      "Bu iki yöntem farklı tekniklerle uygulanır. Her iki yöntemin de avantajları vardır. Ancak bir yöntemin herkes için daha iyi olduğunu söylemek doğru değildir. Hastanın göz yapısına ve sağlık durumuna göre en uygun yöntemi seçiyoruz.",
+      "## 6. Ameliyattan sonra hasta ne zaman telefon, bilgisayar kullanabilir ve araba sürebilir?",
+      "Bu süre hastaya ve kullanılan yönteme göre değişir. İlk günlerde gözleri dinlendirmek önemlidir. Bilgisayar ve telefon kullanımı konusunda doktorun tavsiyelerine uyulmalıdır. Araba kullanmaya ise görme yeterli ve güvenli olduğunda başlanmalıdır.",
+      "## 7. Son yıllarda lazer göz ameliyatına olan ilgi arttı mı? Özellikle gençler bu ameliyatı daha fazla tercih ediyor mu?",
+      "Son yıllarda lazer göz ameliyatlarına ilgi artıyor. Özellikle gözlük veya lens kullanmak istemeyen gençler bu yöntem hakkında daha fazla bilgi almak istiyor. Ancak ameliyat kararı sadece isteğe göre verilmemelidir. Öncelikle göz sağlığı kontrol edilmelidir."
+    ]
+  },
+  {
+    id: "haber-17",
+    kategori: "BİLİM & SAĞLIK",
+    baslik: "Japonya’da kanser tedavisinde dikkat çeken keşif: Bakteri tümörleri yok etti",
+    ozet: "Japon bilim insanları, kanserli tümörleri yok eden Ewingella americana bakterisini keşfetti. Prof. Dr. Volkan Kılıç, buluşun kanser tedavisinde yeni bir dönemin kapısını aralayabileceğini söyledi.",
+    yazar: "İlknur Cerrahoğlu",
+    tarih: "14 Aralık 2026",
+    sure: "5 dk okuma",
+    gorsel: "images/ilknur japonya/Prof. Dr Volkan Kılıç.JPG",
+    gorselAciklama: "",
+    galeri: [{ gorsel: "images/ilknur japonya/Prof. Dr Volkan Kılıç(1).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/ilknur japonya/Prof. Dr Volkan Kılıç.JPG", aciklama: "", oran: "4 / 3" },
+],
+    metin: [
+      "Japon bilim insanları, kanserli tümörleri yok eden bakteriyi keşfetti. Prof. Dr. Volkan Kılıç, buluşun kanser tedavisinde yeni bir dönemin kapısını aralayabileceğini söyledi.",
+      "Japonya’da bilim insanları, kanser tedavisinde yeni yöntemlerin geliştirilmesine yönelik dikkat çekici bir araştırma gerçekleştirdi. Farklı amfibi ve sürüngen türlerinin sindirim sistemlerinden elde edilen 45 bakteri türünü inceleyen araştırmacılar, bunlardan 9’unun tümör karşıtı özellik gösterdiğini belirledi. İncelenen bakteriler arasından öne çıkan Ewingella americana’nın ise farelerde kolon kanseri tümörlerini yok etmede başarılı sonuç verdiği ortaya konuldu.",
+      "Araştırmada, oksijensiz ortamlarda da çoğalabilen Ewingella americana bakterisinin tümör dokularına yönelme özelliği incelendi. Vücuda verilen bakteri, bağışıklık sisteminin ulaşabildiği sağlıklı dokularda yok edilirken oksijenin sınırlı olduğu tümör dokularına yerleşerek çoğalmaya başladı. Burada kanser hücrelerine zarar veren bakteri, tümörün parçalanmasını sağladı.",
+      "## Bakteri Bağışıklık Sistemini De Harekete Geçiriyor",
+      "Araştırmanın en dikkat çekici sonuçlarından biri, bakterinin yalnızca kanser hücrelerini doğrudan yok etmesiyle sınırlı kalmaması oldu. Tümör dokusunun parçalanmasıyla kanser hücrelerinin bağışıklık sistemi tarafından tanınabilir hale geldiği ve vücudun kendi savunma mekanizmasının da mücadeleye katıldığı gözlemlendi. Böylece bakteri hem doğrudan tümör üzerinde etkili oldu hem de bağışıklık sisteminin kanser hücrelerini tanımasına yardımcı oldu.",
+      "Araştırmada, tedavi sonrasında iyileşen farelere aynı kanser hücreleri yeniden verildiğinde tümör oluşumunun engellendiği görüldü. Daha önce kanserle karşılaşmamış farelerde ise kanserin ölümcül sonuçlara yol açtığı belirlendi. Bu sonuç, bakterinin bağışıklık sisteminde kanser hücrelerine karşı koruyucu bir yanıt oluşturabileceğini gösterdi.",
+      "Konuyla ilgili değerlendirmelerde bulunan Prof. Dr. Volkan Kılıç, araştırmanın en önemli yönünün bakterinin bağışıklık sistemini de harekete geçirmesi olduğunu belirtti. Kılıç, bakterinin hem kanser hücrelerini doğrudan yok ettiğini hem de bağışıklık hücrelerinin kanseri tanımasını sağladığını ifade etti.",
+      "## İnsanlarda Kullanılması İçin Doz ve Güvenlik Belirlenmeli",
+      "Araştırmanın fareler üzerinde başarılı sonuçlar vermesine rağmen bakterinin insanlarda tedavi amacıyla kullanılabilmesi için daha fazla araştırma yapılması gerekiyor. İnsan vücudunda oluşturabileceği etkilerin, güvenli dozunun ve olası yan etkilerinin belirlenmesi gerektiğini vurgulayan Kılıç, bakterinin fazla miktarda verilmesinin ciddi sonuçlara yol açabileceğine, düşük dozun ise beklenen etkiyi göstermeyebileceğine dikkat çekti.",
+      "Mikroorganizmaların kanser tedavisinde kullanılması ise tamamen yeni bir yöntem değil. Tüberküloz aşısında kullanılan BCG bakterisi, mesane kanserinin tedavisinde de uygulanıyor. Bu yöntemde bakterinin bağışıklık sistemini harekete geçirerek tümörle mücadeleye katkı sağladığı biliniyor.",
+      "Kılıç, farklı bakterilerin de benzer özellikler gösterebileceğini belirterek doğada keşfedilmeyi bekleyen çok sayıda mikroorganizma ve molekül bulunduğunu ifade etti.",
+      "## Bilimsel Araştırmaların Önündeki En Büyük Engel Ekonomik Yetersizlik",
+      "Bilimsel araştırmaların önündeki engellere de değinen Prof. Dr. Volkan Kılıç, çalışmaların sürdürülebilmesi için en önemli ihtiyaçlardan birinin maddi kaynak olduğunu söyledi. Deneysel araştırmalarda kullanılan kit, antikor ve laboratuvar malzemelerinin yüksek maliyetli olduğunu belirten Kılıç, yeterli bütçe bulunamadığında bilimsel çalışmaların gerçekleştirilemediğini kaydetti.",
+      "Türkiye’deki araştırma koşullarına ilişkin değerlendirmelerde bulunan Kılıç, üniversitelerin proje desteklerinin sınırlı kaldığını ve araştırmacıların farklı kaynaklardan finansman bulmak zorunda olduğunu ifade etti. Altyapı yetersizliklerinin de bilimsel çalışmaların ilerlemesini zorlaştırdığını belirten Kılıç, araştırmacıların zaman zaman başka üniversitelerle iş birliği yapmak durumunda kaldığını söyledi.",
+      "Bu duruma örnek olarak yapay zekâ destekli Raman spektroskopisi projesini gösteren Kılıç, üreme sistemindeki hücresel bozuklukların ameliyata gerek kalmadan tespit edilmesini amaçlayan projenin bütçe yetersizliği nedeniyle sözleşme aşamasına geçemediğini aktardı. Yaklaşık 7,5 milyon liralık bütçeye ihtiyaç duyulan projenin, biyolojik araştırma aşamasına ayrılan kaynağın yetersiz kalması nedeniyle hayata geçirilemediğini belirtti.",
+      "## Üniversitelere Daha Fazla Araştırma Desteği Çağrısı",
+      "Üniversitelerin bilimsel araştırmalarını sürdürebilmesi için devlet desteğinin artırılması gerektiğini vurgulayan Kılıç, özellikle kendi bünyesinde hastanesi ve döner sermaye geliri bulunmayan üniversitelerin finansman konusunda daha fazla güçlük yaşadığını söyledi.",
+      "Yüksek lisans projelerine sağlanan 50 bin liralık desteğin bazı araştırmalarda yalnızca tek bir analiz yapılmasına yettiğini belirten Kılıç, yurt dışında aynı anda 15-20 farklı biyolojik belirtecin incelenebildiğine dikkat çekti. Türkiye’deki sınırlı araştırma bütçelerinin bilimsel çalışmaların kapsamını daralttığını ifade eden Kılıç, bu durumun ülkenin bilimsel gelişimini yavaşlattığını kaydetti.",
+      "Japonya’da gerçekleştirilen araştırma, doğadaki mikroorganizmaların kanser tedavisinde kullanılma potansiyelini ortaya koyarken, yöntemin insanlarda uygulanabilmesi için güvenlik ve klinik araştırma süreçlerinin tamamlanması gerekiyor."
+    ]
+  },
+  {
+    id: "haber-18",
+    kategori: "YAŞAM",
+    baslik: "Protez tırnak uygulamalarında doğal tırnak sağlığı önem taşıyor",
+    ozet: "Güzellik sektöründe yaygınlaşan protez tırnak uygulamaları, doğal tırnak sağlığına etkileriyle merak uyandırıyor. Protez tırnak uzmanı Sıla Yonar, doğru tekniklerin ve sterilizasyon kurallarının önemini anlattı.",
+    yazar: "Pınar Karakaya",
+    tarih: "14 Aralık 2026",
+    sure: "5 dk okuma",
+    gorsel: "images/Pınar Tırnak/foto (1).jpg",
+    gorselAciklama: "",
+    galeri: [{ gorsel: "images/Pınar Tırnak/foto (1).jpeg", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Pınar Tırnak/foto (2).jpeg", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Pınar Tırnak/foto (3).jpeg", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Pınar Tırnak/foto (4).jpeg", aciklama: "", oran: "4 / 3" },],
+    metin: [
+      "Güzellik sektöründe yaygınlaşan protez tırnak uygulamaları, doğal tırnak sağlığına etkileriyle merak uyandırıyor. Protez tırnak uzmanı Sıla Yonar, doğru uygulama tekniklerinin, uygun ürün kullanımının ve sterilizasyon kurallarının önemine dikkat çekerek protez tırnak hakkında merak edilenleri anlattı.",
+      "Son yıllarda estetik ve kişisel bakım uygulamaları arasında öne çıkan protez tırnak, farklı şekil ve tasarım seçenekleriyle yoğun ilgi görüyor. Ancak uygulamanın yaygınlaşması, doğal tırnağa zarar verip vermediği, kullanılan ürünlerin güvenilirliği ve işlem sırasında alınması gereken hijyen önlemleri gibi soruları da beraberinde getiriyor. Konuyla ilgili bilgi almak amacıyla protez tırnak uzmanı Sıla Yonar ile görüşüldü. Yonar, protez tırnağın yapısı, uygulama aşamaları ve doğal tırnak sağlığı üzerindeki etkilerini anlattı.",
+      "## Tırnak üç temel katmandan oluşuyor",
+      "Protez tırnak uygulamasının doğal tırnağa etkisini değerlendiren Sıla Yonar, öncelikle tırnağın anatomik yapısının bilinmesi gerektiğine dikkat çekti. Doğal tırnak plağının üç temel katmandan oluştuğunu belirten Yonar, tırnağın sert yapısının keratin adı verilen proteinden meydana geldiğini ifade etti. Tırnağın uzamasını sağlayan bölgenin matriks olduğunu belirten Yonar, bu bölgenin tırnak kökünde bulunduğunu ve yeni tırnak hücrelerinin oluşumunu sağladığını açıkladı. Protez tırnak uygulamasının doğal tırnak plağının üzerine gerçekleştirildiğini belirten Yonar, işlem sırasında tırnak kökünün ve çevresindeki canlı dokuların korunmasının önemini vurguladı.",
+      "## Doğru teknikle uygulandığında doğal tırnak korunabiliyor",
+      "Protez tırnak yaptırmak isteyen kişilerin en çok merak ettiği konulardan birinin doğal tırnağın zarar görüp görmediği olduğunu belirten Yonar, uygulamanın tek başına tırnak hasarına neden olmadığını, asıl önemli unsurun kullanılan teknik olduğunu ifade etti.",
+      "Uygulama öncesinde doğal tırnak yüzeyinin hazırlanması gerektiğini belirten Yonar, bu aşamada yapılan törpüleme işleminin kontrollü şekilde gerçekleştirilmesinin önemine dikkat çekti. Doğal tırnağın gereğinden fazla inceltilmesinin tırnak yapısını zayıflatabileceğini kaydeden Yonar, yanlış uygulama ve hatalı çıkarma işlemlerinin kırılma, soyulma ve hassasiyet gibi sorunlara yol açabileceğini söyledi. Protez tırnağın doğal tırnaktan zorla çıkarılmasının da hasara neden olabileceğini belirten protez tırnak uzmanı, çıkarma işleminin uygun tekniklerle gerçekleştirilmesi gerektiğini dile getirdi. Yonar, uygulama öncesinde tırnağın mevcut durumunun değerlendirilmesinin ve kişiye uygun yöntemin belirlenmesinin önemini vurguladı.",
+      "## Her işlem sonrasında hijyen kurallarına uyulmalı",
+      "Görüşmede ele alınan bir diğer konu ise protez tırnak uygulamalarında sterilizasyon oldu. Protez tırnak uzmanı, uygulama sırasında kullanılan ekipmanların hijyeninin hem müşteri hem de uygulayıcı sağlığı açısından büyük önem taşıdığını belirtti. Metal ekipmanların her müşteri sonrasında uygun temizlik aşamalarından geçirilmesi ve sterilizasyon işleminin uygulanması gerektiğini ifade eden Yonar, tek kullanımlık törpü ve buffer gibi malzemelerin ise başka müşterilerde tekrar kullanılmaması gerektiğini söyledi. Sterilizasyonun yalnızca ekipmanların yüzeyini temizlemekten ibaret olmadığını belirten Yonar, dezenfeksiyon ve sterilizasyon işlemlerinin birbirinden farklı olduğunu hatırlattı. Yeniden kullanılabilen metal aletlerin uygun şekilde temizlendikten sonra sterilizasyon işleminden geçirilmesi gerektiğini vurguladı.",
+      "## Kullanılan ürünler alerjik reaksiyonlara neden olabilir",
+      "Protez tırnak uygulamalarında kullanılan jel ve akrilik ürünlerin de dikkatli uygulanması gerektiğini belirten Yonar, bazı kişilerin bu ürünlere karşı alerjik reaksiyon geliştirebileceğini ifade etti. Özellikle ürünlerin tırnak çevresindeki ciltle temas etmemesi ve kullanılan malzemelerin üretici talimatlarına uygun şekilde uygulanması gerektiğini kaydeden Yonar, işlem sonrasında kızarıklık, kaşıntı, şişlik veya yanma gibi belirtiler görüldüğünde durumun ihmal edilmemesi gerektiğini söyledi. Tırnakta mantar, enfeksiyon, yara veya farklı bir sağlık problemi bulunması durumunda uygulama yapılmaması gerektiğine de dikkat çeken Yonar, bu tür durumlarda öncelikle sağlık uzmanına başvurulmasının önemini vurguladı.",
+      "## Güzellik uygulamalarında sağlık bilinci öne çıkıyor",
+      "Güzellik Merkezi ile gerçekleştirilen görüşmede, protez tırnak uygulamalarında estetik görünümün yanı sıra hijyen ve doğal tırnak sağlığının da öncelikli olması gerektiği ortaya konuldu. Sıla Yonar’ın değerlendirmelerine göre doğru uygulama tekniği, uygun ürün kullanımı ve düzenli hijyen işlemleri, protez tırnak uygulamalarında olası risklerin azaltılmasında önemli rol oynuyor. Protez tırnak yaptırmayı düşünen kişilerin uygulama öncesinde kullanılan ekipmanların hijyen koşullarını, uygulayıcının deneyimini ve işlem yöntemini sorgulaması gerekiyor. Güzellik uygulamalarında kalıcı ve sağlıklı sonuçlar elde edebilmek için estetik beklentilerin yanında doğal tırnak yapısının korunması da önem taşıyor."
+    ]
+  },
+  
+  
 
 ];
 

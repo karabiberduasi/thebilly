@@ -1639,7 +1639,7 @@ body {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--accent, #260f0e);
+  color: var(--accent, #ffffff);
 }
 
 .team-card__name {
@@ -1656,7 +1656,7 @@ body {
   line-height: 1;
   text-align: center;
   user-select: none;
-  color: var(--accent, #7a0b06);
+  color: var(--accent, #260302);
 }
 
 /* Aşağıya doğru yumuşak genişleyen CV çekmecesi */
