@@ -2,8 +2,8 @@ var EKIP = [
   {
     id: "uye-1",
     isim: "Buğra Can Yıldırım",
-    titre: "EV GENCİ",
-    foto: "ekip/buğra.jpeg",
+    titre: "Gazeteci/Web & Ön Yüz Geliştirici",
+    foto: "ekip/buğra.png",
     cv: "pirana gibi bi adam",
     iletisim: "https://www.instagram.com/bugra8u/"
   },
@@ -17,33 +17,33 @@ var EKIP = [
   },
   {
     id: "uye-3",
-    isim: "Ad Soyad 3",
-    titre: "Görüntü Yönetmeni & Kurgu",
-    foto: "images/ekip/uye3.jpg",
-    cv: "Belgesel yapımcılığı, video haber çekimi ve post-prodüksiyon süreçlerini yönetiyor.",
+    isim: "Atahan Cavcar",
+    titre: "Gazeteci/Sosyal Medya",
+    foto: "images/ekip/atahan.png",
+    cv: "herhangi bir adam",
     iletisim: ""
   },
   {
     id: "uye-4",
-    isim: "Ad Soyad 4",
-    titre: "Fotoğraf Editörü",
-    foto: "images/ekip/uye4.jpg",
-    cv: "Belgesel fotoğrafçılık ve saha çekimleri üzerine odaklanıyor.",
+    isim: "Yağmur Özmen",
+    titre: "Gazeteci/Editör",
+    foto: "images/ekip/yağmur.png",
+    cv: "Anadolu Üniversitesi Gazetecilik Bölümü öğrencisi; bitirme projesinde editörlük görevini yürütmekte ve özel haberler hazırlamaktadır. The Billy üretim ekibinin bir parçasıdır.",
     iletisim: ""
   },
   {
     id: "uye-5",
-    isim: "Ad Soyad 5",
-    titre: "Podcast Yapımcısı",
+    isim: "Gaziza Burkanova",
+    titre: "Gazeteci/Muhabir",
     foto: "images/ekip/uye5.jpg",
-    cv: "Ses tasarımı, kültür sohbetleri ve sesli belgesel formatları hazırlıyor.",
+    cv: "Gazetecilik Öğrencisi Eğitim: Anadolu Üniversitesi, Gazetecilik Bölümü – 4. Sınıf Uyruğu: Kazakistan * Video montajı ve kurgu * Haber yazımı ve röportaj * Dijital medya içerik üretimi",
     iletisim: ""
   },
   {
     id: "uye-6",
-    isim: "Ad Soyad 6",
-    titre: "Muhabir",
-    foto: "images/ekip/uye6.jpg",
+    isim: "Pınar Karakaya",
+    titre: "Gazeteci/Muhabir",
+    foto: "images/ekip/pınar.png",
     cv: "Yerel gündem, çevre ve gençlik odaklı saha haberleri hazırlıyor.",
     iletisim: ""
   },
