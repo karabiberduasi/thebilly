@@ -32,7 +32,7 @@ var EKIP = [
   },
   {
     id: "uye-5",
-    isim: "Gaziza Burkanova",
+    isim: "Gaziza Bukenova",
     titre: "Gazeteci/Muhabir",
     foto: "ekip/gaziza.png",
     cv: "Gazetecilik Öğrencisi Eğitim: Anadolu Üniversitesi, Gazetecilik Bölümü – 4. Sınıf Uyruğu: Kazakistan * Video montajı ve kurgu * Haber yazımı ve röportaj * Dijital medya içerik üretimi",
@@ -56,25 +56,25 @@ var EKIP = [
   },
   {
     id: "uye-8",
-    isim: "Ad Soyad 8",
-    titre: "Görsel Tasarım & Sanat Yönetmeni",
-    foto: "images/ekip/uye8.jpg",
+    isim: "Mehmet Taşdöğen",
+    titre: "Köşe Yazarı/Gazeteci",
+    foto: "ekip/mehmet.png",
     cv: "Fanzin estetiği, tipografi, editoryal illüstrasyon ve sosyal medya görsellerini tasarlıyor.",
     iletisim: ""
   },
   {
     id: "uye-9",
-    isim: "Ad Soyad 9",
-    titre: "Web & Ön Yüz Geliştirici",
-    foto: "images/ekip/uye9.jpg",
+    isim: "İlknur Cerrahoğlu",
+    titre: "Gazeteci/Muhabir",
+    foto: "ekip/ilknur.png",
     cv: "Dijital yayın arayüzleri ve interaktif veri görselleştirme araçları geliştiriyor.",
     iletisim: ""
   },
   {
     id: "uye-10",
-    isim: "Ad Soyad 10",
-    titre: "Sosyal Medya & Dağıtım",
-    foto: "images/ekip/uye10.jpg",
+    isim: "Aruzhan Makhmutova",
+    titre: "Gazeteci/aruzhan.png",
+    foto: "ekip/aruzhan.png",
     cv: "İçerik dağıtım stratejileri ve okur topluluğu iletişimini koordine ediyor.",
     iletisim: ""
   }

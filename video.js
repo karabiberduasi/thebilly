@@ -15,6 +15,13 @@ document.addEventListener('DOMContentLoaded', function () {
     if (url) node.style.backgroundImage = 'url("' + String(url).replace(/"/g, '%22') + '")';
   }
 
+  // YouTube linklerinden VIDEO_ID ayıklayıcı
+  function getYouTubeId(url) {
+    if (!url) return '';
+    var m = String(url).match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+    return m ? m[1] : '';
+  }
+
   host.innerHTML = '';
 
   var feature = el('div', 'vid-feature');
@@ -31,10 +38,25 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function show(i) {
     var v = VIDEOLAR[i];
+    var ytId = getYouTubeId(v.video);
 
     stage.textContent = '';
     stage.style.backgroundImage = '';
-    if (v.video) {
+
+    if (ytId) {
+      // YouTube videosu ise iframe olarak göm
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube.com/embed/' + ytId + '?rel=0';
+      iframe.title = v.baslik || 'YouTube Video';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.allowFullscreen = true;
+      iframe.style.width = '100%';
+      iframe.style.height = '100%';
+      iframe.style.border = '0';
+      stage.appendChild(iframe);
+    } else if (v.video) {
+      // Normal .mp4 dosyası ise eski oynatıcı çalışmaya devam etsin
       var player = document.createElement('video');
       player.controls = true;
       player.preload = 'metadata';
@@ -47,7 +69,7 @@ document.addEventListener('DOMContentLoaded', function () {
       var icon = el('span');
       icon.innerHTML = PLAY.replace('width="16" height="16"', 'width="40" height="40"');
       ph.appendChild(icon);
-      ph.appendChild(el('span', '', '[Video dosyası eklenince burada oynar]'));
+      ph.appendChild(el('span', '', '[Video linki eklenince burada oynar]'));
       stage.appendChild(ph);
     }
 
@@ -68,7 +90,11 @@ document.addEventListener('DOMContentLoaded', function () {
     card.type = 'button';
 
     var thumb = el('div', 'vid-card__thumb');
-    setBg(thumb, v.gorsel);
+    var ytId = getYouTubeId(v.video);
+    // Kapak fotoğrafı boşsa veya varsayılan değilse YouTube kapağını kullan
+    var cover = v.gorsel || (ytId ? 'https://img.youtube.com/vi/' + ytId + '/hqdefault.jpg' : '');
+    setBg(thumb, cover);
+
     var play = el('span', 'vid-card__play');
     play.innerHTML = PLAY;
     thumb.appendChild(play);
