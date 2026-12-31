@@ -232,6 +232,69 @@ document.addEventListener('DOMContentLoaded', function () {
 
     galeriGoster(0);
   }
+  // 8.5 Rastgele Köşe Yazısı Kutusu (ekip.js -> Mehmet Taşdöğen bilgileriyle)
+  var elKoseWrapper = document.getElementById('h-kose-wrapper');
+  var elKoseYazar = document.getElementById('h-kose-yazar');
+  var elKoseIcerik = document.getElementById('h-kose-icerik');
+
+  if (elKoseWrapper && elKoseYazar && elKoseIcerik && Array.isArray(HABERLER) && haber.koseYazisi !== true) {
+    var koseYazilari = HABERLER.filter(function (item) {
+      return item && item.koseYazisi === true && item.id !== haber.id;
+    });
+
+    if (koseYazilari.length > 0) {
+      var secilenKose = koseYazilari[Math.floor(Math.random() * koseYazilari.length)];
+
+      var yazarBilgi = null;
+      if (typeof EKIP !== 'undefined' && Array.isArray(EKIP)) {
+        yazarBilgi = EKIP.find(function (u) {
+          return u.isim && u.isim.toLowerCase().indexOf('mehmet taşdöğen') !== -1;
+        });
+      }
+
+      var yazarIsim = (yazarBilgi && yazarBilgi.isim) ? yazarBilgi.isim : 'Mehmet Taşdöğen';
+      var yazarTitre = (yazarBilgi && yazarBilgi.titre) ? yazarBilgi.titre : 'Köşe Yazarı/Gazeteci';
+      var yazarFoto = (yazarBilgi && yazarBilgi.foto) ? encodeURI(yazarBilgi.foto).replace(/"/g, '%22') : '';
+
+     elKoseYazar.innerHTML =
+        '<div class="column-box__photo"' + (yazarFoto ? ' style="background-image:url(\'' + yazarFoto + '\')"' : '') + '></div>' +
+        '<div class="column-box__author-meta">' +
+          '<strong class="column-box__author-name">' + yazarIsim + '</strong>' +
+          '<span class="column-box__author-role">' + yazarTitre + '</span>' +
+        '</div>';
+
+      // Köşe yazısının gerçek metnini (paragraf dizisi veya düz metin) hazırla
+      var koseMetinHtml = '';
+      if (Array.isArray(secilenKose.metin) && secilenKose.metin.length > 0) {
+        koseMetinHtml = secilenKose.metin.map(function (p) {
+          return '<p>' + p + '</p>';
+        }).join('');
+      } else if (typeof secilenKose.metin === 'string' && secilenKose.metin.trim()) {
+        koseMetinHtml = '<p>' + secilenKose.metin + '</p>';
+      } else if (secilenKose.ozet) {
+        koseMetinHtml = '<p>' + secilenKose.ozet + '</p>';
+      }
+
+      elKoseIcerik.innerHTML =
+        '<h3 class="column-box__title"><a href="haber.html?id=' + secilenKose.id + '">' + secilenKose.baslik + '</a></h3>' +
+        '<div class="column-box__text">' + koseMetinHtml + '</div>' +
+        '<a class="column-box__link" href="haber.html?id=' + secilenKose.id + '">Devamı için tıkla →</a>';
+
+      // 'block' DEĞİL 'flex' olmalı ki CSS'teki yükseklik ve kesme kuralı çalışsın!
+      elKoseWrapper.style.display = 'flex';
+      // Köşe yazısı kutusunun maksimum yüksekliğini haber metninin yüksekliğine eşitle
+      function koseYuksekliginiEsitle() {
+        var elHaberBody = document.querySelector('.story__body');
+        if (elHaberBody && window.innerWidth > 1150) {
+          elKoseWrapper.style.maxHeight = elHaberBody.offsetHeight + 'px';
+        } else {
+          elKoseWrapper.style.maxHeight = '';
+        }
+      }
+      setTimeout(koseYuksekliginiEsitle, 150);
+      window.addEventListener('resize', koseYuksekliginiEsitle);
+    }
+  }
   // 9. Sağ Sütunu ("Diğer haberler") Sol Metin Yüksekliğiyle Eşitle
   function sagSutunYukseklikEsitle() {
     var solSutun = document.getElementById('h-metin');
@@ -271,3 +334,88 @@ document.addEventListener('DOMContentLoaded', function () {
   window.addEventListener('load', sagSutunYukseklikEsitle);
   window.addEventListener('resize', sagSutunYukseklikEsitle);
 });
+// 10. Sağ Üst Modern Gazete Kartı (Tarih, Saat, Eskişehir Canlı Hava Durumu)
+  var elEdGun = document.getElementById('ed-gun');
+  var elEdAyYil = document.getElementById('ed-ay-yil');
+  var elEdHaftaGun = document.getElementById('ed-hafta-gun');
+  var elEdSaat = document.getElementById('ed-saat');
+  var elEdSicaklik = document.getElementById('ed-sicaklik');
+  var elEdDurum = document.getElementById('ed-durum');
+
+  if (elEdGun && elEdAyYil && elEdHaftaGun) {
+    function tarihSaatGuncelle() {
+      var simdi = new Date();
+      var gun = String(simdi.getDate()).padStart(2, '0');
+      var ay = simdi.toLocaleDateString('tr-TR', { month: 'long' }).toLocaleUpperCase('tr-TR');
+      var yil = simdi.getFullYear();
+      var haftaGun = simdi.toLocaleDateString('tr-TR', { weekday: 'long' }).toLocaleUpperCase('tr-TR');
+      var saat = simdi.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
+
+      elEdGun.textContent = gun;
+      elEdAyYil.textContent = ay + ' ' + yil;
+      elEdHaftaGun.textContent = haftaGun;
+      if (elEdSaat) elEdSaat.textContent = saat + ' · TSİ';
+    }
+
+    tarihSaatGuncelle();
+    setInterval(tarihSaatGuncelle, 30000);
+  }
+
+  if (elEdSicaklik && elEdDurum && typeof fetch === 'function') {
+    var wmoKodlari = {
+      0: 'Açık', 1: 'Az Bulutlu', 2: 'Parçalı Bulutlu', 3: 'Bulutlu',
+      45: 'Sisli', 48: 'Kırağı Sisli',
+      51: 'Hafif Çisenti', 53: 'Çisenti', 55: 'Yoğun Çisenti',
+      61: 'Hafif Yağmurlu', 63: 'Yağmurlu', 65: 'Şiddetli Yağmur',
+      71: 'Hafif Karlı', 73: 'Kar Yağışlı', 75: 'Yoğun Karlı',
+      80: 'Sağanak Yağış', 95: 'Fırtınalı'
+    };
+
+    // Eskişehir koordinatları (39.7767, 30.5206) - API key gerektirmez
+    fetch('https://api.open-meteo.com/v1/forecast?latitude=39.7767&longitude=30.5206&current_weather=true')
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (data && data.current_weather) {
+          var cw = data.current_weather;
+          elEdSicaklik.textContent = Math.round(cw.temperature) + '°C';
+          elEdDurum.textContent = wmoKodlari[cw.weathercode] || 'Güncel';
+        }
+      })
+      .catch(function () {
+        elEdDurum.textContent = 'Eskişehir';
+      });
+  }
+// 11. Orta Kutu: Canlı Döviz Kurları (USD, EUR, GBP -> TRY)
+  var elMkUsd = document.getElementById('mk-usd');
+  var elMkEur = document.getElementById('mk-eur');
+  var elMkGbp = document.getElementById('mk-gbp');
+  var elMkStatus = document.getElementById('mk-status');
+
+  if (elMkUsd && elMkEur && elMkGbp && typeof fetch === 'function') {
+    fetch('https://open.er-api.com/v6/latest/USD')
+      .then(function (r) {
+        if (!r.ok) throw new Error('API hatası');
+        return r.json();
+      })
+      .then(function (data) {
+        if (data && data.rates && data.rates.TRY) {
+          var usdToTry = data.rates.TRY;
+          var eurToTry = data.rates.EUR ? (usdToTry / data.rates.EUR) : null;
+          var gbpToTry = data.rates.GBP ? (usdToTry / data.rates.GBP) : null;
+
+          elMkUsd.textContent = usdToTry.toFixed(2).replace('.', ',') + ' ₺';
+          if (eurToTry) elMkEur.textContent = eurToTry.toFixed(2).replace('.', ',') + ' ₺';
+          if (gbpToTry) elMkGbp.textContent = gbpToTry.toFixed(2).replace('.', ',') + ' ₺';
+
+          if (elMkStatus && data.time_last_update_utc) {
+            var guncelleme = new Date(data.time_last_update_utc);
+            elMkStatus.textContent = 'Güncelleme: ' + guncelleme.toLocaleDateString('tr-TR');
+          } else if (elMkStatus) {
+            elMkStatus.textContent = 'Canlı kur verisi';
+          }
+        }
+      })
+      .catch(function () {
+        if (elMkStatus) elMkStatus.textContent = 'Kur verisi alınamadı';
+      });
+  }

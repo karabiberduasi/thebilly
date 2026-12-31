@@ -43,7 +43,7 @@ var EKIP = [
     isim: "Pınar Karakaya",
     titre: "Gazeteci/Muhabir",
     foto: "ekip/pınar.png",
-    cv: "Yerel gündem, çevre ve gençlik odaklı saha haberleri hazırlıyor.",
+    cv: ".",
     iletisim: ""
   },
   {
@@ -59,7 +59,7 @@ var EKIP = [
     isim: "Mehmet Taşdöğen",
     titre: "Köşe Yazarı/Gazeteci",
     foto: "ekip/mehmet.png",
-    cv: "Fanzin estetiği, tipografi, editoryal illüstrasyon ve sosyal medya görsellerini tasarlıyor.",
+    cv: "",
     iletisim: ""
   },
   {
@@ -67,7 +67,7 @@ var EKIP = [
     isim: "İlknur Cerrahoğlu",
     titre: "Gazeteci/Muhabir",
     foto: "ekip/ilknur.png",
-    cv: "Dijital yayın arayüzleri ve interaktif veri görselleştirme araçları geliştiriyor.",
+    cv: "",
     iletisim: ""
   },
   {
@@ -75,7 +75,7 @@ var EKIP = [
     isim: "Aruzhan Makhmutova",
     titre: "Gazeteci/aruzhan.png",
     foto: "ekip/aruzhan.png",
-    cv: "İçerik dağıtım stratejileri ve okur topluluğu iletişimini koordine ediyor.",
+    cv: "",
     iletisim: ""
   }
 ];

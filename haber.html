@@ -7,19 +7,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap">
 <link rel="stylesheet" href="style.css">
 <script src="haberler.js"></script>
+<script src="ekip.js"></script>
 <script src="haber.js" defer></script>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap">
 </head>
 <body>
 <div class="page">
 
   <!-- ÜST MENÜ + ARAMA -->
   <header class="topbar">
-        <a class="logo-link" href="index.html">
-  <img style="width: 159px;" src="images/the-billy.png" alt="The Billy">
-</a>
+    <a class="logo-link" href="index.html">
+      <img style="width: 159px;" src="images/the-billy.png" alt="The Billy">
+    </a>
     <nav class="nav" aria-label="Ana menü">
       <a href="index.html" aria-current="page">Haber</a>
       <a href="podcast.html">Podcast</a>
@@ -35,16 +36,64 @@
 
   <!-- HABER (içeriği haber.js, haberler.js'ten doldurur) -->
   <main class="story">
-    <header class="story__head">
-      <span class="tag" id="h-kategori"></span>
-      <h1 style="padding: 0px;" id="h-baslik"></h1>
-      <p class="story__summary" id="h-ozet"></p>
-      <div class="story__meta">
-        <span id="h-yazar"></span>
-        <span id="h-tarih"></span>
-        <span id="h-sure"></span>
-      </div>
-    </header>
+
+    <div class="story__head-wrap">
+      <header class="story__head">
+        <span class="tag" id="h-kategori"></span>
+        <h1 style="padding: 0px;" id="h-baslik"></h1>
+        <p class="story__summary" id="h-ozet"></p>
+        <div class="story__meta">
+          <span id="h-yazar"></span>
+          <span id="h-tarih"></span>
+          <span id="h-sure"></span>
+        </div>
+      </header>
+
+      <!-- ORTA: CANLI PİYASA / KÜNYE KUTUSU -->
+      <aside class="story__market" aria-label="Piyasa ve hızlı bilgiler">
+        <div class="market__top">
+          <span class="market__label">GÜNCEL PİYASA</span>
+          <span class="market__sub">TRY</span>
+        </div>
+        <div class="market__list">
+          <div class="market__row">
+            <span class="market__name">USD / TRY</span>
+            <strong class="market__val" id="mk-usd">--,--</strong>
+          </div>
+          <div class="market__row">
+            <span class="market__name">EUR / TRY</span>
+            <strong class="market__val" id="mk-eur">--,--</strong>
+          </div>
+          <div class="market__row">
+            <span class="market__name">GBP / TRY</span>
+            <strong class="market__val" id="mk-gbp">--,--</strong>
+          </div>
+        </div>
+        <div class="market__foot" id="mk-status">Canlı kur verisi</div>
+      </aside>
+
+      <!-- SAĞ: MODERN GAZETE KARTI (TARİH & HAVA DURUMU) -->
+      <aside class="story__edition" aria-label="Tarih ve hava durumu">
+        <div class="edition__top">
+          <span class="edition__label">THE BILLY · ESKİŞEHİR</span>
+          <span class="edition__dot" aria-hidden="true"></span>
+        </div>
+        <div class="edition__date">
+          <span class="edition__day-num" id="ed-gun">--</span>
+          <div class="edition__date-meta">
+            <strong id="ed-ay-yil">------ ----</strong>
+            <span id="ed-hafta-gun">--------</span>
+          </div>
+        </div>
+        <div class="edition__weather">
+          <span class="edition__temp" id="ed-sicaklik">--°C</span>
+          <div class="edition__weather-meta">
+            <strong id="ed-durum">Yükleniyor...</strong>
+            <span id="ed-saat">--:--</span>
+          </div>
+        </div>
+      </aside>
+    </div>
 
     <figure class="story__hero">
       <div class="story__image" id="h-gorsel">
@@ -54,19 +103,28 @@
     </figure>
 
     <div class="story__layout">
-  <article class="story__body" id="h-metin"></article>
-  
-  <aside class="story__more" aria-label="Diğer haberler">
-    <!-- GALERİ KUTUSU (Diğer Haberler'in Hemen Üstünde) -->
-    <div id="h-galeri-wrapper" style="display: none; margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--line);">
-      <h2 style="font-family: var(--font-impact); font-size: 24px; margin-bottom: 12px; text-transform: uppercase;">Foto Galeri</h2>
-      <div id="h-galeri" class="story-gallery"></div>
+      <!-- SOL SÜTUN: KÖŞE YAZISI -->
+      <aside id="h-kose-wrapper" class="column-box" style="display: none;">
+        <span class="tag tag--small">KÖŞE YAZISI</span>
+        <div id="h-kose-yazar" class="column-box__author"></div>
+        <div id="h-kose-icerik" class="column-box__body"></div>
+      </aside>
+
+      <!-- ORTA SÜTUN: HABER METNİ -->
+      <article class="story__body" id="h-metin"></article>
+
+      <!-- SAĞ SÜTUN: FOTO GALERİ & DİĞER HABERLER -->
+      <aside class="story__more" aria-label="Diğer haberler">
+        <div id="h-galeri-wrapper" style="display: none; margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--line);">
+          <h2 style="font-family: var(--font-impact); font-size: 24px; margin-bottom: 12px; text-transform: uppercase;">Foto Galeri</h2>
+          <div id="h-galeri" class="story-gallery"></div>
+        </div>
+
+        <h2>Diğer haberler</h2>
+        <div id="h-diger"></div>
+      </aside>
     </div>
 
-    <h2>Diğer haberler</h2>
-    <div id="h-diger"></div>
-  </aside>
-</div>
   </main>
 
   <!-- DEVASA YAZI -->
@@ -75,12 +133,11 @@
   </div>
 
   <!-- FOOTER -->
-  <!-- FOOTER -->
   <footer class="footer">
     <div class="footer__info">
       <nav class="footer__nav" aria-label="Alt menü">
         <a href="hakkimizda.html">Hakkımızda</a>
-        <a href="hakkimizda.html">Künye</a>
+     <a href="hakkimizda.html">Künye</a>
         <a href="index.html">İletişim</a>
       </nav>
       <span class="footer__copy">© 2026 The Billy</span>

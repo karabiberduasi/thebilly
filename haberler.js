@@ -16,7 +16,13 @@ var HABERLER = [
     sure: "3 dk okuma",
     gorsel: "images/demetçayir_LATE_74782_179331_IMG_4909.jpg",
     gorselAciklama: "Eskişehir'de 71 yıldır aralıksız berberlik yapan Zeki Tarhan",
-    galeri: [
+    galeri: [{ gorsel: "images/Demet Berber/BERBER (1).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Berber/BERBER (2).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Berber/BERBER (3).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Berber/BERBER (4).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Berber/BERBER (5).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Berber/BERBER (6).JPG", aciklama: "", oran: "4 / 3" },
+     
     ],
     metin: [
       "Eskişehir’de 71 yıldır aralıksız berberlik yapan Zeki Tarhan (83), hala dükkanını ilk günkü hevesiyle açtığını söyledi. Küçük dükkanından kazandığıyla 3 çocuğunu büyütüp okuttuğunu ifade eden Tarhan, “Müşterilerim uzun yıllardır benden başkasına tıraş olmaz. Ayağında kısa pantolonla gelip şu anda dede olmuş müşterilerim hala bana geliyor” dedi.",
@@ -29,6 +35,7 @@ var HABERLER = [
   },
   {
     id: "haber-2",
+    koseYazisi: true,
     kategori: "EKONOMİ",
     baslik: "Fon Vurgunu",
     ozet: "Manisa Akhisar’daki süt fabrikası atıl bırakılırken borsa değeri katbekat şişirildi; o hisseler fonlara doldurulurken denetleyen ile denetlenen aynı masadaydı.",
@@ -63,6 +70,7 @@ var HABERLER = [
   },
   {
     id: "haber-3",
+    koseYazisi: true,
     kategori: "DÜNYA",
     baslik: "Azerbaycan ve Aliyev’in Hamleleri",
     ozet: "Uluslararası ilişkilerde 'ebedi dostluklar değil, kalıcı çıkarlar vardır' kuralı Kafkasya'da gözler önüne serilirken, Bakü yönetiminin adımları Türkiye-Azerbaycan hattında yeni bir süreci tetikliyor.",
@@ -97,6 +105,14 @@ var HABERLER = [
     gorsel: "images/butik.JPG",
     gorselAciklama: "",
     galeri: [
+      { gorsel: "images/Demet Tanju/tanju (1).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Tanju/tanju (2).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Tanju/tanju (3).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Tanju/tanju (4).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Tanju/tanju (5).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Tanju/tanju (6).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Tanju/tanju (7).JPG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Demet Tanju/tanju (8).JPG", aciklama: "", oran: "4 / 3" },
 
     ],
     metin: [
@@ -199,6 +215,12 @@ var HABERLER = [
     gorsel: "images/engelli hanım.jpeg",
     gorselAciklama: "",
     galeri: [
+      { gorsel: "images/Atahan AJ/1 (1).PNG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan AJ/1 (1).jpeg", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan AJ/1 (2).PNG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan AJ/1 (3).PNG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Atahan AJ/1 (4).PNG", aciklama: "", oran: "4 / 3" },
+
    
     ],
     metin: [
@@ -245,6 +267,7 @@ var HABERLER = [
   },
   {
     id: "uc-yillik-universite-tartismasi",
+    koseYazisi: true,
     kategori: "EĞİTİM",
     baslik: "Üç Yıllık Üniversite Tartışması",
     ozet: "Lisans eğitimini üç yıla indirme önerisi, hayata erken atılma ve tasarruf vaatleriyle gündemde; ancak ortaöğretimdeki hazırbulunuşluk açıkları, köklü üniversitelerin sessizliği ve temel bilimlerdeki derinleşme ihtiyacı bu tartışmayı basit bir takvim hesabının ötesine taşıyor.",
@@ -936,6 +959,118 @@ var HABERLER = [
       "Programın devamında Anadolu Üniversitesi Eğitim Fakültesi’nden Prof. Dr. Adnan Boyacı ile “Üniversiteden Okula Bakmak” başlıklı bir söyleşi gerçekleştirildi. Söyleşide günümüz okulunun durumu, değişen dünyada okulun nasıl değişmesi gerektiği ve öğretmenlerin bu değişime nasıl hazırlanabileceği konuşuldu. Daha sonra ERG Kıdemli Politika Analisti Özgenur Korlu tarafından “Eğitim Politikalarını Veri Temelli İzleme” başlıklı bir atölye yapıldı. Bu bölümde eğitim politikalarını takip etmek için hangi verilere ihtiyaç olduğu anlatıldı. Etkinliğin son bölümünde ise “Okulu Birlikte Düşünmek” adlı açık mikrofon oturumu gerçekleştirildi. Katılımcılar ve akademisyenler eğitim, okul ve öğretmenler hakkında düşüncelerini paylaştı. Etkinlik, eğitim alanında farklı kişilerin bir araya gelmesi ve bilgi alışverişinde bulunması açısından verimli bir buluşma oldu."
     ]
   },
+  {
+    id: "brukselin-isiltisi-kongo",
+    koseYazisi: true,
+    kategori: "KÖŞE YAZISI",
+    baslik: "Brüksel’in Işıltısı, Kongo’nun Kesik Elleri ve Değişmeyen Sömürü Düzeni",
+    ozet: "Avrupa’nın kalbi Brüksel’deki refahın ve insan hakları söyleminin arkasında yatan Kongo sömürüsünden günümüzün nadir metal yarışına uzanan değişmeyen düzen.",
+    yazar: "Mehmet Taşdöğen",
+    tarih: "2026",
+    sure: "4 dk okuma",
+    gorsel: "images/Köşe Yazıları/brüksel.jpg", // Görsel yolunu buraya ekleyebilirsin (ör: "images/kongo.jpg")
+    gorselAciklama: "",
+    metin: [
+      "Avrupa’nın kalbi Brüksel’de herhangi bir meydana adım attığımızda bizi ilk karşılayan şey kusursuz bir estetik ve refah duygusudur. Geniş bulvarlar, görkemli saraylar, insan hakları bildirgeleri... İnsanın ister istemez gözü kamaşır. Oysa bu göz kamaştıran vitrinin hemen arkasında, harcı kanla karılmış devasa bir sessizlik yatar. O sessizliğin adı Kongo’dur.",
+      "Hikâye bundan yaklaşık yüz kırk yıl önce, 1800’lerin sonunda başladı. Belçika Kralı II. Leopold, harita üzerinde cetvelle çizdiği koca bir ülkeyi, Kongo’yu kendi şahsi mülkü ilan etti. Dünyaya ise bu işgali \"karanlık kıtaya medeniyet ve Hristiyanlık götürme\" projesi olarak anlattı. Gerçekte olan ise insanlık tarihinin en karanlık yağmalarından biriydi. Avrupa’da otomobil lastikleri ve telgraf kabloları için kauçuğa, saraylar için fildişine duyulan açlık büyüdükçe, Kongo halkı akılalmaz bir angarya düzenine hapsedildi. Günlük kauçuk kotasını dolduramayan köylülerin, hatta çocuklarının elleri ibret olsun diye kesildi. Kayıtlara geçen bu vahşette 10 milyondan fazla —kimi çalışmalara göre 20 milyona yakın— insan hayatını kaybetti, bir o kadarı sakat bırakıldı.",
+      "Peki, bir avuç Avrupalı milyonlarca insanı nasıl kontrol edebildi? İşte tam bu noktada sömürgeciliğin sadece silahla değil, insanın zihnini ve toplumsal dokusunu dönüştürerek işlediğini görüyoruz. Belçika, Kongo’ya sadece asker göndermedi; misyoner okulları ve kiliseler aracılığıyla yerli halkın kendi dilini, inancını ve hafızasını \"ilkel\" ilan edip sildi. Toplumun içinden seçilen küçük bir azınlığa Batılı kıyafetler giydirip ayrıcalıklar tanıyarak, kendi halkına yabancılaşmış \"okumuş bir yerel elit\" yarattı. Afrikalıların o meşhur sözündeki gibi; sömürgeciler geldiğinde yerlilerin elinde altın ve madenler, sömürgecilerin elinde ise İncil vardı. Zaman geçti; yerlilerin elinde İncil kaldı, altınlar ve madenler ise Avrupa’ya taşındı.",
+      "1960 yılına gelindiğinde Kongo, Patrice Lumumba liderliğinde bağımsızlığını ilan etti. Lumumba, \"Artık kendi topraklarımızın efendisiyiz\" dediği an, sömürgeciliğin sadece bayrak indirmekle bitmeyeceği gerçeğiyle yüzleşti. Kongo’nun zenginliklerinden vazgeçmek istemeyen Batılı güçler, bu kez kılık değiştirdi. Doğrudan işgal yerine yeni sömürgecilik devreye sokuldu. Lumumba katledildi; yerine Batı’nın askeri ve siyasi \"danışmanlarının\" yönlendirdiği, kendi halkını ezen ama çok uluslu şirketlerin çıkarlarını gözeten yerel diktatörler ve işbirlikçi aparatlar getirildi.",
+      "Bugün değişen hiçbir şey yok; sadece yöntemler ve isimler güncellendi. Dün kauçuk ve fildişi için elleri kesilen Kongo halkı, bugün akıllı telefonlarımızın, elektrikli arabalarımızın bataryalarında kullanılan kobalt, koltan ve nadir metaller uğruna aynı sömürü çarkının içinde eziliyor. Sömürgeci bugün bazen hiçbir askerini sahaya sürmeden, o toprakların içinden devşirdiği yerel aktörlerle madenleri yağmalamaya devam ediyor; bazen de tıpkı bugün Filistin’de gördüğümüz gibi, \"güvenlik\" veya \"medeniyet\" maskesi altında en çıplak, en acımasız şiddeti uygulayarak topraklara ve hayata el koyuyor.",
+      "Batı’nın vicdan sahibi bireysel aydınlarını tenzih ederek söylemek gerekir ki; kurumsal olarak Brüksel’in ve Batı başkentlerinin insan hakları söylemi derin bir ikiyüzlülük barındırıyor. Sömürgeci, doğası gereği her zaman sömürmenin bir yolunu arayacaktır; dün fildişiydi, bugün nadir metaller, yarın su ya da veri... Bu nedenle asıl mesele, sömürgecinin ne kadar zalim olduğunu anlatıp durmakla sınırlı kalmamalıdır. Asıl mesele, sömürgeciliğin kullandığı o görünmez aparatları —bizi birbirimize düşüren yapay ayrımları, zihinlerimizi teslim alan kültürel emperyalizmi ve içimizden devşirilen işbirlikçi mekanizmaları— deşifre etmektir. Özgürlüğün gerçek yolu, zalimin insafını beklemekten değil; her anlamda \"sömürülebilir\" olmaktan çıkmanın bilincini ve iradesini kuşanmaktan geçiyor."
+    ]
+  },
+  {
+    id: "nicin-bilim",
+    koseYazisi: true,
+    kategori: "KÖŞE YAZISI",
+    baslik: "Niçin Bilim?",
+    ozet: "Doğal kaynakları sınırlı bir ülkenin sömürülmeden ayakta kalabilmesi ve refah üretebilmesi için bilim bir tercih değil, varoluşsal bir zorunluluktur.",
+    yazar: "Mehmet Taşdöğen",
+    tarih: "5 Aralık 2026",
+    sure: "4 dk okuma",
+    gorsel: "images/Köşe Yazıları/bilim.jpg", // Görsel yolunu buraya ekleyebilirsin (ör: "images/bilim.jpg")
+    gorselAciklama: "",
+    metin: [
+      "Doğal kaynak zenginliği bulunmayan ülkelerin ekonomik ve siyasi bağımsızlığını koruyabilmesi, elindeki sınırlı imkânları rasyonel kullanmasına bağlıdır. Petrolü ve doğalgazı olmayan bir ekonomide enerji açığı kolay kapanmıyor; sanayileşme ve kent yaşamı büyüdükçe bu açık daha da derinleşiyor. Elektrik üretimini nükleer santraller veya yenilenebilir enerji kaynaklarıyla dengelemeye çalışsanız bile, ulaşımdan tarıma kadar hayatın her alanını ayakta tutan akaryakıt için her yıl dışarıya devasa bir fatura ödemek zorundasınız.",
+      "Elbette küresel ticarette her ülkenin her ürünü kendi sınırları içinde üretmesi gerekmez; uluslararası iş bölümü almak kadar satmayı da içerir. Ancak dışarıdan aldığınız enerji ve yüksek teknoloji faturasını yalnızca tarım ürünleri veya düşük katma değerli mallar satarak kapatamazsınız. Türkiye’nin yalnızca akıllı telefon ithalatına bir yılda ödediği döviz tutarı dahi (2025 yılı TÜİK verilerine göre yaklaşık 3,03 milyar dolar) binlerce ton tarım ürünü ihracatına karşılık geliyor; üstelik temel gıda ve tarım ürünlerinin önemli bir bölümünü de artık dışarıdan temin ediyoruz. Bu kısır döngüyü kırmanın tek yolu, teknolojiyi yalnızca tüketen bir pazar olmaktan çıkıp ürettiğinden daha fazlasını ihraç edebilen bir bilim ekosistemine geçmektir.",
+      "## Ustalık Yetmez Üreten Bilim Gerekir",
+      "Günümüz dünyasında teknolojik rekabetin ekseni, mevcut bilgiyi uygulamaktan yeni bilgiyi ve temel bileşeni üretmeye kaymış durumdadır. Bu dönüşümü en çarpıcı biçimde tıp alanında gözlemlemek mümkündür. Dünyanın en yetenekli cerrahlarını yetiştirmek elbette büyük bir başarıdır; ancak modern sağlık sistemlerinde asıl belirleyici güç, ilaç molekülünü geliştiren, genom ve DNA dizileme teknolojilerine hükmeden ve yüksek hassasiyetli tıbbi cihazları tasarlayan ülkelerin elindedir. Ameliyathanedeki cerrahınız ne kadar mahir olursa olsun, kullandığı görüntüleme sistemini, cerrahi robotu veya hedefe yönelik akıllı ilacı dışarıdan alıyorsanız dışa bağımlılık sürer.",
+      "Benzer bir tablo sanayi ve savunma teknolojileri için de geçerlidir. Yerli mühendislik kabiliyetiyle geliştirilen savunma ürünleri kısa ve orta vadede önemli bir eşik atlatabilir. Ancak atom altı dünyayla uğraşamıyorsanız, nanoteknolojide ve yeni nesil bilgisayar mimarilerinde derinliğiniz yoksa bu kazanımlar geçici kalmaya mahkûmdur. Çünkü bugünün en gelişmiş sistemleri, yarın başka laboratuvarlarda keşfedilecek yeni bir temel malzeme veya hesaplama yöntemi karşısında hızla güncelliğini yitirebilir.",
+      "## Yeni Rekabet Alanları",
+      "Küresel güç dengelerini belirleyen yeni rekabet alanı, yarı iletken teknolojisi, ileri yazılım mimarileri ve nadir toprak elementlerinin malzeme bilimiyle birleştiği noktada şekilleniyor. Toprağın altında nadir metallere sahip olmak bir ülkeyi kendiliğinden zengin ya da stratejik güç yapmaz; o cevheri ham halde satıp başkalarının işlediği ürünü pahalıya geri aldığınız sürece sömürülme riski ortadan kalkmaz. Nadir metallere gerçek değerini kazandıran şey, onları atomik düzeyde işleyip çip endüstrisinden savunma sanayiine ve tıbbi cihazlara kadar uzanan süper kullanım alanlarına dönüştüren malzeme bilimidir.",
+      "Yarı iletken ve çip tasarımına hâkim olamayan bir ülkenin yazılım alanında tam özerklik kurması da mümkün değildir. Yazılım, üzerinde çalıştığı donanımın sınırları ve güvenliği ölçüsünde bağımsızdır. Dolayısıyla geleceğin dünyasında söz sahibi olmak, mevcut teknolojileri satın alıp montajlamaktan değil, o teknolojilerin doğduğu temel fizik, kimya, biyoloji ve malzeme bilimi laboratuvarlarında söz söylemekten geçiyor.",
+      "## Tek Kanatla Uçulmaz",
+      "Böylesi bir bilimsel ve teknolojik sıçrama ise tek başına mühendislik veya fen bilimleriyle taşınamaz. Kısıtlı kaynakların hangi önceliklerle dağıtılacağını belirlemek, üniversite ve araştırma kurumlarını liyakat zemininde örgütlemek ve toplumsal aklı rasyonel bir düzene kavuşturmak ancak güçlü bir sosyal bilim birikimiyle mümkündür. Kurumsal hafızası zayıf, hukuk ve yönetim mimarisi öngörülebilir olmayan yapılarda en parlak teknik fikirler dahi sürdürülebilir bir ekosisteme dönüşemez.",
+      "Sonuç olarak doğal kaynakları sınırlı bir ülkenin sömürülmeden ayakta kalabilmesi ve refah üretebilmesi için bilim bir tercih değil, varoluşsal bir zorunluluktur. Tarım ürünleri satarak akıllı telefon ve akaryakıt faturasını kapatmanın mümkün olmadığı bu çağda, asıl mesele hem fen hem de sosyal bilimlerde yeni bilgi üreten bir iklimi inşa edebilmektir. Bilimin kurucu aklına yaslanmayan her kalkınma hamlesi, dışarıdan alınan teknolojinin faturası büyüdükçe nefesini kaybedecektir."
+    ]
+  },
+  {
+    id: "s400-degil-f35-sorunu",
+    koseYazisi: true,
+    kategori: "KÖŞE YAZISI",
+    baslik: "S-400 Değil F-35 veya Amerika Sorunu Var",
+    ozet: "Önümüzdeki üç dört yıllık kritik süreçte eldeki tek hazır ve bağımsız yüksek irtifa kalkanını verip, Kongre’nin insafına kalmış bir F-35 vaadini beklemek akılcı mı?",
+    yazar: "Mehmet Taşdöğen",
+    tarih: "2026",
+    sure: "5 dk okuma",
+    gorsel: "images/Köşe Yazıları/s400.jpeg", // Görsel yolunu buraya ekleyebilirsin (ör: "images/s400.jpg")
+    gorselAciklama: "",
+    metin: [
+      "Son günlerde televizyon ekranlarında ve haber sitelerinde garip bir yarış başladı. Herkes elimizdeki S-400 hava savunma sistemini bir an önce elden çıkarıp Amerika Birleşik Devletleri (ABD) yapımı F-35 savaş uçaklarını karşılama telaşında. Sanki depoda unutulmuş eski bir eşyayı satıp yerine yepyeni bir araba alacakmışız gibi konuşuluyor. Oysa bu acele, Dimyat’a pirince giderken evdeki bulgurdan olmaya benziyor.",
+      "Bugün yapılan tartışmaların ne kadar sağlıklı olduğunu anlamak için önce hafızamızı tazelemekte fayda var.",
+      "## Türkiye Bu Sistemi Neden Aldı?",
+      "2010’lu yılların başında Türkiye’nin yüksek irtifa ve uzun menzilli bir hava savunma sistemine acil ihtiyacı vardı. Önce Çin ile masaya oturuldu ancak müttefik baskısı ve şartlardaki pürüzler nedeniyle bu ihale iptal edildi. Ardından Kuzey Atlantik Antlaşması Örgütü (NATO) müttefiklerimiz olan ABD’den Patriot ve Avrupa’dan SAMP/T sistemleri istendi.",
+      "Batılı müttefiklerimiz bize ne uygun fiyat verdi ne de teknoloji transferine yanaştı. Üstelik Suriye krizi sürerken sınırımızı korumak için getirilen Patriot bataryalarını bile en kritik anda söküp götürdüler. Kendi gökyüzünü başkalarının siyasi insafına bırakmak istemeyen Ankara, 2017 yılında Rusya’dan S-400’leri satın aldı. Yani bu karar keyfi bir tercih değil, müttefiklerin yarattığı bir zorunluluktu.",
+      "## Hangi Gerekçe Bugün Değişti?",
+      "Milli Savunma Bakanı Yaşar Güler geçtiğimiz günlerde \"İhtiyaç olduğu zamanda alındı, şimdi başka ihtiyaçlarla değiştirmek istiyoruz\" dedi. Ancak kamuoyuna şu basit sorunun cevabını kimse vermiyor. 2017 yılında S-400’ü almamızı gerektiren hangi tehdit bugün ortadan kalktı?",
+      "Çevremizdeki balistik füze yağmuru mu durdu? Aksine bölge son yıllarda hiç olmadığı kadar füze savaşlarına sahne oldu. Ege’deki hava dengesi mi rahatladı? Tam tersine Yunanistan, Fransa’dan Rafale uçakları aldı ve 2028 sonrası için F-35 siparişi verdi. Batılı müttefikler bize koşulsuz ve teknoloji transferli Patriot mu önerdi? Hayır. Öyleyse eldeki bu sistemi çıkarma acelesi nereden kaynaklanıyor?",
+      "## İsrail Tehdidi Caydırıcılık İstiyor",
+      "Tartışmada ısrarla gözden kaçırılan en yakıcı gerçek ise Doğu Akdeniz ve Ortadoğu’daki İsrail gerilimidir. İsrail’in bölgedeki saldırgan tutumu ve pervasızlığı ortadayken, Türkiye’nin hava sahası savunmasında en küçük bir zafiyet veya belirsizlik göstermesi kabul edilemez. Caydırıcılığımız net, tartışmasız ve bağımsız olmazsa İsrail şımarmaya ve tehdit dilini yükseltmeye devam eder.",
+      "S-400’ün en büyük stratejik değeri de tam burada ortaya çıkıyor. Bu sistem NATO ağına entegre olmadığı için, müttefik kaynaklı veya İsrail eksenli olası bir krizde dışarıdan yazılım müdahalesine tamamen kapalıdır. Emri Ankara verir, füzeyi Türkiye ateşler. İsrail’in bölgede ABD desteğine yaslanarak sürdürdüğü hava üstünlüğü iddiasına karşı, eldeki en güçlü ve bağımsız caydırıcılık kalkanını kendi elimizle sökmek stratejik bir körlüktür.",
+      "## Yaptırım Değil Egemenlik Dayatması",
+      "Karşımızda eşit iki müttefik arasındaki bir ticaret anlaşmazlığı durmuyor. ABD, Amerika’nın Hasımlarıyla Yaptırımlar Yoluyla Mücadele Etme Yasası (CAATSA) adı verilen kendi iç hukuk metnini bağımsız bir ülkeye dayatıyor. Üstelik yeni konuşulan yol haritası tam bir müstemleke hukuku görüntüsü veriyor.",
+      "İddialara göre Türkiye sadece S-400’leri ülkeden çıkarmayacak, sistemin teslimat ve çıkış belgelerini içeren bir doğrulama dosyasını Washington’a sunacak. Ardından bir daha almama sözü verecek. Bunun karşılığında ise ABD’den somut bir uçak teslimatı değil, sadece Kongre’de 30 ila 90 gün sürecek inceleme ve bekleme süreçlerini başlatma vaadi alacak. Bir devletin kendi savunma sistemini elden çıkarıp karşı tarafa rapor vermesi diplomasi değil, egemenlik alanının daraltılmasıdır.",
+      "## Anahtarı Başkasında Olan Uçak",
+      "Peki uğruna bu kadar taviz istenen F-35 gerçekten Türkiye’nin sorunlarını çözecek mi? 1980’lerde F-16 aldığımızda ortada bir iş birliği, ortak üretim ve teknoloji transferi vardı. Zamanla bu uçağın bilgisayarına müdahale edebildik, kendi mühimmatlarımızı taktık ve bugün ÖZGÜR projesiyle millileştiriyoruz.",
+      "F-35 ise bambaşka bir dünya. Tamamen dijital ve merkezî sunuculara bağlı kapalı bir kutu. Yazılım güncellemeleri, görev planlama dosyaları ve lojistik onayları doğrudan ABD’nin elinde. Yani uçak sizin hangarınızda dursa bile, Washington istemezse tam kapasiteyle havalanamaz veya kendi milli füzelerinizi atamaz. ABD’ye rağmen kullanılamayan bir uçak, özellikle de İsrail ile gerilim yaşanabilecek bir coğrafyada stratejik bir güç değil, pahalı bir kiralamadır.",
+      "## Yerli Şemsiyenin Bugünkü Rakamları",
+      "Türkiye’nin geliştirdiği milli uzun menzilli hava savunma sistemi SİPER ve katmanlı Çelik Kubbe projesi önemli bir eşiği aştı. Ancak hamaset yerine rakamlara bakalım.",
+      "2024 yılı sonunda envantere giren SİPER Ürün-1 sistemi 100 kilometre üzeri menzile ve yaklaşık 20 kilometre irtifaya ulaşıyor. Geliştirme aşamasındaki SİPER Ürün-2 ile 150 kilometre üzeri menzil ve 30 kilometre irtifa hedefleniyor. Arkasında ise savunma kaynaklarına göre 460 ila 470 kilometreyi aşkın tespit menziline sahip olduğu belirtilen milli erken ihbar radarı yer alıyor.",
+      "Buna karşılık bugün elimizde hazır ve harbe dönük duran S-400 sisteminin radarı 600 kilometreye kadar tespit yapabiliyor, 30 kilometre irtifaya çıkabiliyor ve Türkiye’ye teslim edilen füzelerle 250 kilometrelik bir alanı doğrudan kilitleyebiliyor. Üstelik SİPER’in ülke geneline yayılacak sayıda üretilmesi ve S-400’ün tek başına sunduğu derin balistik caydırıcılık seviyesine ulaşması 2028 ila 2030 yıllarını bulacak.",
+      "## Üç Dört Yıllık Boşluk Kapatılamaz",
+      "Önümüzdeki üç dört yıllık kritik süreçte eldeki tek hazır ve bağımsız yüksek irtifa kalkanını verip, karşılığında Kongre’nin insafına kalmış bir F-35 vaadini beklemek akılcı bir hesap değildir. Gerçek güvenlik dışarıdan alınan izin belgelerinde değil, yerli KAAN ve SİPER tam kapasiteye ulaşana kadar evdeki bulguru ve eldeki caydırıcı gücü koruyabilmekte yatıyor."
+    ]
+  },
+  {
+    id: "psikologlarda-egitim-mezuniyetle-bitmiyor",
+    kategori: "EĞİTİM",
+    baslik: "Psikologlarda Eğitim Mezuniyetle Bitmiyor",
+    ozet: "2025 yılında Zhubanov Üniversitesi’nden mezun olan İbaydullayeva Merey, yaklaşık bir yıldır “Qamqorlyq” merkezinde özel gereksinimli çocuklarla çalışıyor ve mesleki gelişimde sürekli öğrenmenin önemine dikkat çekiyor.",
+    yazar: "", // Muhabir / yazar adını buraya ekleyebilirsin
+    tarih: "2026",
+    sure: "3 dk okuma",
+    gorsel: "", // Görsel yolunu buraya ekleyebilirsin (ör: "images/psikolog-merey.jpg")
+    gorselAciklama: "",
+    galeri:[ { gorsel: "images/Aruzhan Psikolog/IMG_5586.PNG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Psikolog/IMG_5587.PNG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Psikolog/IMG_5588.PNG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Psikolog/IMG_5589.PNG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Psikolog/IMG_5590.PNG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Psikolog/IMG_5591.PNG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Psikolog/IMG_5592.PNG", aciklama: "", oran: "4 / 3" },
+      { gorsel: "images/Aruzhan Psikolog/IMG_5593.PNG", aciklama: "", oran: "4 / 3" },],
+    metin: [
+      "Üniversiteden mezun olmak, eğitim sürecinin sona erdiği anlamına gelmiyor. Özellikle psikoloji gibi sürekli gelişen alanlarda çalışan uzmanların yeni bilgiler edinmesi ve mesleki becerilerini geliştirmesi büyük önem taşıyor. 2025 yılında Zhubanov Üniversitesi’nden mezun olan İbaydullayeva Merey, bu anlayışla mesleki gelişimini sürdürmeye devam ediyor.",
+      "Yaklaşık bir yıldır “Qamqorlyq” merkezinde çalışan Merey, özel gereksinimli çocuklarla ilgileniyor ve merkezin duyu bütünleme odasında görev yapıyor. Mesleğini severek yaptığını belirten genç psikolog, çalışırken yalnızca çocukların gelişimine katkıda bulunmadığını, aynı zamanda kendisinin de öğrendiğini ve farklı psikoloji alanları hakkında bilgi edindiğini ifade ediyor. Merey’in mesleki yolculuğu, üniversite eğitiminin ardından da öğrenmeye devam etmenin önemini gösteriyor. Psikoloji alanında teorik bilgilerin yanı sıra uygulamalı deneyim kazanmak, farklı yaklaşımları tanımak ve mesleki bilgileri güncellemek de uzmanların gelişiminde önemli bir yer tutuyor.",
+      "## Deneyim Paylaşımı ve Sürekli Eğitim",
+      "Merey’e göre özel gereksinimli çocuklarla çalışmak sabır, dikkat ve her çocuğun bireysel özelliklerini anlamayı gerektiriyor. Her çocuğun ihtiyaçları ve gelişim süreci farklı olduğu için uygun yaklaşımı belirlemek büyük önem taşıyor. Genç psikolog, çocukların gelişimindeki olumlu değişimleri görmenin ve onların ilerlemesine katkıda bulunmanın kendisini mutlu ettiğini belirtiyor. Bununla birlikte, mesleki gelişimin yalnızca üniversitede edinilen bilgilerle sınırlı kalmaması gerektiğini düşünüyor.",
+      "Merey, meslektaşlarıyla gerçekleştirilen deneyim paylaşımı toplantılarının ve mesleki eğitimlerin kendisi için önemli öğrenme fırsatları oluşturduğunu vurguluyor. Röportajın gerçekleştirildiği gün, merkezde çalışan uzmanlar bir araya gelerek yuvarlak masa toplantısında deneyimlerini paylaşırken aynı zamanda otizmli çocukları anlamaya yönelik bir eğitime katılıyor. Söz konusu eğitimin, Saint Petersburg’dan gelen bir uzman tarafından verildiği belirtiliyor. Bu tür toplantılar, uzmanların karşılaştıkları mesleki zorlukları tartışmalarına, birbirlerinin deneyimlerinden yararlanmalarına ve yeni bilgiler edinmelerine olanak sağlıyor. Meslektaşlar arasında bilgi paylaşımının yanı sıra uzmanlardan alınan eğitimler de psikologların farklı çalışma yöntemlerini tanımalarına yardımcı oluyor.",
+      "## Diploma Bir Başlangıç",
+      "Psikoloji alanında sürekli eğitim, uzmanların mesleki gelişimlerini desteklemenin yanı sıra özel gereksinimli çocukların bireysel ihtiyaçlarını daha iyi anlamalarına da katkı sağlayabiliyor. Yeni bilgiler edinmek, farklı yaklaşımları öğrenmek ve mesleki deneyim paylaşmak, çalışma sürecinde karşılaşılan durumların daha iyi değerlendirilmesine yardımcı oluyor. Merey, psikologların kendilerini geliştirmelerinin meslek hayatları boyunca devam etmesi gerektiğini düşünüyor. Ona göre diploma, mesleki yolculuğun yalnızca başlangıcını oluşturuyor; çalışma hayatında karşılaşılan farklı durumlar ise yeni şeyler öğrenme ihtiyacını beraberinde getiriyor.",
+      "Genç psikolog, gelecekte de eğitimlere katılarak bilgilerini geliştirmeyi ve mesleki deneyimini artırmayı hedefliyor. Ayrıca psikoloji alanında çalışmak isteyen öğrencilere yalnızca üniversitede öğrendikleriyle yetinmemelerini, yeni araştırmaları takip etmelerini, eğitimlere katılmalarını ve uygulamalı becerilerini geliştirmelerini tavsiye ediyor. İbaydullayeva Merey’in deneyimi, eğitimin mezuniyetle sona ermediğini ve mesleki gelişimin sürekli devam eden bir süreç olduğunu ortaya koyuyor. Özellikle çocuklarla çalışan uzmanlar için öğrenmeye açık olmak, yeni bilgileri takip etmek ve deneyimleri paylaşmak büyük önem taşıyor. Sonuç olarak sürekli eğitim, psikologların kendilerini geliştirmelerine ve mesleki sorumluluklarını daha bilinçli bir şekilde yerine getirmelerine yardımcı olan önemli bir süreç olarak öne çıkıyor."
+    ]
+  }
+  
 ];
 
 
