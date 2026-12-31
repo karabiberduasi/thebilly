@@ -399,7 +399,6 @@ var HABERLER = [
       { gorsel: "images/Yağmur EFF AÇILIŞ/EFF Toplu Fotoğraf.JPG", aciklama: "EFF Toplu Fotoğraf", oran: "4 / 3" },
       { gorsel: "images/Yağmur EFF AÇILIŞ/Eskişehir Uluslararası Film Festivali Jüri Heyet Kurul Üyesi Özgür Çalışkan Biket İlhan_a Ödülünü Verirken.JPG", aciklama: "Eskişehir Uluslararası Film Festivali Jüri Heyet Kurul Üyesi Özgür Çalışkan Biket İlhan_a Ödülünü Verirken", oran: "4 / 3" },
       { gorsel: "images/Yağmur EFF AÇILIŞ/Festival Yönetmeni Sırrı Serhat Serter Sponsorlara Plaketlerini Takdim Ederken.JPG", aciklama: "Festival Yönetmeni Sırrı Serhat Serter Sponsorlara Plaketlerini Takdim Ederken", oran: "4 / 3" },
-      { gorsel: "images/Yağmur EFF AÇILIŞ/Festival Yönetmeni Sırrı Serhat Serter Sponsorlara Plaketlerini Takdim Ederken 3.JPG", aciklama: "Festival Yönetmeni Sırrı Serhat Serter Sponsorlara Plaketlerini Takdim Ederken", oran: "4 / 3" },
       { gorsel: "images/Yağmur EFF AÇILIŞ/Rektör Adıgüzel ve Nilüfer Aydan.JPG", aciklama: "Rektör Adıgüzel ve Nilüfer Aydan", oran: "4 / 3" },
       { gorsel: "images/Yağmur EFF AÇILIŞ/Sinema Oyuncusu Nilüfer Aydan.JPG", aciklama: "Sinema Oyuncusu Nilüfer Aydan", oran: "4 / 3" },
       { gorsel: "images/Yağmur EFF AÇILIŞ/Sinema ve Televizyon Öğrencisi Nesil Jannet Bilgeç.JPG", aciklama: "Sinema ve Televizyon Öğrencisi Nesil Jannet Bilgeç", oran: "4 / 3" },
