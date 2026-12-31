@@ -73,7 +73,7 @@ var EKIP = [
   {
     id: "uye-10",
     isim: "Aruzhan Makhmutova",
-    titre: "Gazeteci/aruzhan.png",
+    titre: "Gazeteci/Muhabir",
     foto: "ekip/aruzhan.png",
     cv: "",
     iletisim: ""
